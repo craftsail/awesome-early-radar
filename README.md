@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-11-28
+### 最新一期：2026-11-29
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 104 个，细查 20 个，🟢 窗口内 10 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 103 个，细查 20 个，🟢 窗口内 10 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 94.3 | 🟢 窗口内 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 20 AI testers on 20 different phones, in parallel, on GitHub… | 2642 | +2585 |
-| 90.2 | 🟢 窗口内 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Non-invasive MCP accelerator plugin for Google Antigravity (… | 2096 | +1839 |
-| 90 | 🟢 窗口内 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat — Free open-source 3D/2D desktop typing cat & AI com… | 1819 | +1801 |
-| 89.2 | 🟢 窗口内 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows in Rust, with SponsorBlock… | 1691 | +1691 |
-| 86.8 | 🟢 窗口内 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | Native PC port layer for an Xbox Series X/S title: the game'… | 1388 | +1388 |
-| 81.9 | 🟢 窗口内 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | Agent skill to build games, interactive scenes, web pages an… | 1031 | +919 |
-| 80.8 | 🟢 窗口内 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Find the holes before someone else does. A fast, 100% Rust v… | 840 | +840 |
-| 80.6 | 🟢 窗口内 | [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | Curated list of open-source GTA VI (GTA 6) reverse engineeri… | 850 | +826 |
-| 79.9 | 🟢 窗口内 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | KuroCat — Free open-source native desktop cat pet & OBS over… | 780 | +780 |
-| 78.7 | 🟢 窗口内 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | Agent skill: turn four pixel art views into fake-3D sprites… | 1106 | +706 |
+| 90.5 | 🟢 窗口内 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Non-invasive MCP accelerator plugin for Google Antigravity (… | 2508 | +1881 |
+| 90.1 | 🟢 窗口内 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 20 AI testers on 20 different phones, in parallel, on GitHub… | 2743 | +1822 |
+| 89.8 | 🟢 窗口内 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows in Rust, with SponsorBlock… | 1818 | +1772 |
+| 89.8 | 🟢 窗口内 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat — Free open-source 3D/2D desktop typing cat & AI com… | 1994 | +1771 |
+| 88.7 | 🟢 窗口内 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | Native PC port layer for an Xbox Series X/S title: the game'… | 1620 | +1620 |
+| 85.2 | 🟢 窗口内 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | Agent skill to build games, interactive scenes, web pages an… | 1493 | +1209 |
+| 78.9 | 🟢 窗口内 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | KuroCat — Free open-source native desktop cat pet & OBS over… | 828 | +713 |
+| 78.5 | 🟢 窗口内 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Find the holes before someone else does. A fast, 100% Rust v… | 859 | +694 |
+| 77.6 | 🟢 窗口内 | [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | Curated list of open-source GTA VI (GTA 6) reverse engineeri… | 885 | +640 |
+| 77.3 | 🟢 窗口内 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | Agent skill: turn four pixel art views into fake-3D sprites… | 1163 | +626 |
 
-**🚀 爆发**：[Marvisak/VIctory](https://github.com/Marvisak/VIctory) 每天 +3157 · [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) 每天 +1866 · [xcl-dev/xcl](https://github.com/xcl-dev/xcl) 每天 +1173 · [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) 每天 +1087 · [Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) 每天 +1065
+**🚀 爆发**：[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) 每天 +2255 · [Marvisak/VIctory](https://github.com/Marvisak/VIctory) 每天 +2642 · [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) 每天 +1093 · [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) 每天 +1070 · [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) 每天 +1050
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 59/82 · 🔴 先核对 27/45 · 🟡 在降温 0/6 · 🔵 已被发现 3/5 · 💤 不活跃 0/1 · 🟢 窗口内 12/26
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 59/84 · 🔴 先核对 27/45 · 🟡 在降温 0/6 · 🔵 已被发现 3/5 · 💤 不活跃 0/1 · 🟢 窗口内 12/27
 
-**趋势**：`claude-code` 28 个 · `codex` 22 个 · `windows` 22 个 · `ai-agents` 20 个 · `mcp-server` 17 个 · `model-context-protocol` 13 个
+**趋势**：`claude-code` 27 个 · `windows` 22 个 · `codex` 20 个 · `ai-agents` 18 个 · `mcp-server` 18 个 · `llm` 13 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-11-29](radar/2026/11/2026-11-29.md) | 103 | 8 | 10 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 | [2026-11-28](radar/2026/11/2026-11-28.md) | 104 | 10 | 10 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
 | [2026-11-27](radar/2026/11/2026-11-27.md) | 105 | 9 | 14 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
 | [2026-11-26](radar/2026/11/2026-11-26.md) | 106 | 10 | 14 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
@@ -59,6 +60,5 @@
 | [2026-11-18](radar/2026/11/2026-11-18.md) | 94 | 12 | 8 | 15 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) |
 | [2026-11-17](radar/2026/11/2026-11-17.md) | 96 | 5 | 5 | 15 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) |
 | [2026-11-16](radar/2026/11/2026-11-16.md) | 95 | 13 | 5 | 15 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) |
-| [2026-11-15](radar/2026/11/2026-11-15.md) | 98 | 12 | 4 | 15 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) |
 
 <!-- radar:end -->
