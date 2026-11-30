@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-11-30](2026/11/2026-11-30.md) | 104 | 7 | 9 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 | [2026-11-29](2026/11/2026-11-29.md) | 103 | 8 | 10 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 | [2026-11-28](2026/11/2026-11-28.md) | 104 | 10 | 10 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
 | [2026-11-27](2026/11/2026-11-27.md) | 105 | 9 | 14 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
