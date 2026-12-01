@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-11-30
+### 最新一期：2026-12-01
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 104 个，细查 20 个，🟢 窗口内 9 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 102 个，细查 20 个，🟢 窗口内 11 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 91.1 | 🟢 窗口内 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | Non-invasive MCP accelerator plugin for Google Antigravity (… | 2804 | +1986 |
-| 89.7 | 🟢 窗口内 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | Native PC port layer for an Xbox Series X/S title: the game'… | 1759 | +1759 |
-| 89.5 | 🟢 窗口内 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat — Free open-source 3D/2D desktop typing cat & AI com… | 2193 | +1737 |
-| 88.3 | 🟢 窗口内 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows in Rust, with SponsorBlock… | 1900 | +1567 |
-| 86.8 | 🟢 窗口内 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | Agent skill to build games, interactive scenes, web pages an… | 1887 | +1384 |
-| 80.6 | 🟢 窗口内 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | VILauncher by the VIPortLive team: install, update and play… | 827 | +827 |
-| 78.1 | 🆕 🟢 窗口内 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | Inkworks: an agent skill for interactive 3D how-it-works pag… | 667 | +667 |
-| 77.9 | 🟢 窗口内 | [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) | Experimental Xbox Series compatibility runtime for Windows x… | 658 | +658 |
-| 76.6 | 🟢 窗口内 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | KuroCat — Free open-source native desktop cat pet & OBS over… | 886 | +593 |
-| 71.7 | 🟡 在降温 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 20 AI testers on 20 different phones, in parallel, on GitHub… | 2881 | +1302 |
+| 90.3 | 🆕 🟢 窗口内 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes… | 2702 | +1851 |
+| 89.9 | 🟢 窗口内 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | The AI-native screen recorder. Record your screen and talk;… | 1802 | +1798 |
+| 89.8 | 🟢 窗口内 | [ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | Native PC port layer for an Xbox Series X/S title: the game'… | 2053 | +1777 |
+| 89.3 | 🟢 窗口内 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | Agent skill to build games, interactive scenes, web pages an… | 2344 | +1705 |
+| 88.9 | 🟢 窗口内 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop… | 2435 | +1651 |
+| 88 | 🟢 窗口内 | [zortos293/XSEmu](https://github.com/zortos293/XSEmu) | Experimental Xbox Series X/S (GDK) title runner for Windows,… | 1526 | +1526 |
+| 84.1 | 🟢 窗口内 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows in Rust, with SponsorBlock… | 2067 | +1106 |
+| 81.6 | 🟢 窗口内 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | VILauncher: install, update and play community game projects… | 895 | +895 |
+| 79.2 | 🟢 窗口内 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | Inkworks: an agent skill for interactive 3D how-it-works pag… | 732 | +732 |
+| 78.6 | 🟢 窗口内 | [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) | Experimental Xbox Series compatibility runtime for Windows x… | 696 | +696 |
 
-**🚀 爆发**：[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) 每天 +2277 · [Marvisak/VIctory](https://github.com/Marvisak/VIctory) 每天 +2257 · [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 每天 +684 · [xcl-dev/xcl](https://github.com/xcl-dev/xcl) 每天 +938 · [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) 每天 +930
+**🚀 爆发**：[readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) 每天 +507 · [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) 每天 +1999 · [Marvisak/VIctory](https://github.com/Marvisak/VIctory) 每天 +1894 · [Wangdev0/ebti](https://github.com/Wangdev0/ebti) 每天 +1137 · [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 每天 +709
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 59/93 · 🔴 先核对 27/45 · 🟡 在降温 0/6 · 🔵 已被发现 3/5 · 💤 不活跃 0/1 · 🟢 窗口内 12/27
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 62/97 · 🔴 先核对 27/45 · 🟡 在降温 0/6 · 🔵 已被发现 3/5 · 💤 不活跃 0/1 · 🟢 窗口内 12/27
 
-**趋势**：`claude-code` 31 个 · `windows` 22 个 · `codex` 21 个 · `ai-agents` 20 个 · `mcp-server` 14 个 · `llm` 12 个
+**趋势**：`claude-code` 29 个 · `windows` 23 个 · `ai-agents` 22 个 · `codex` 21 个 · `agent-skills` 12 个 · `llm` 11 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-01](radar/2026/12/2026-12-01.md) | 102 | 10 | 11 | 15 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) |
 | [2026-11-30](radar/2026/11/2026-11-30.md) | 104 | 7 | 9 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 | [2026-11-29](radar/2026/11/2026-11-29.md) | 103 | 8 | 10 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 | [2026-11-28](radar/2026/11/2026-11-28.md) | 104 | 10 | 10 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
@@ -59,6 +60,5 @@
 | [2026-11-20](radar/2026/11/2026-11-20.md) | 99 | 14 | 3 | 15 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) |
 | [2026-11-19](radar/2026/11/2026-11-19.md) | 98 | 9 | 6 | 15 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) |
 | [2026-11-18](radar/2026/11/2026-11-18.md) | 94 | 12 | 8 | 15 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) |
-| [2026-11-17](radar/2026/11/2026-11-17.md) | 96 | 5 | 5 | 15 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) |
 
 <!-- radar:end -->
