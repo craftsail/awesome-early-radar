@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-05](2026/12/2026-12-05.md) | 103 | 10 | 7 | 15 | [xikhar/papercraft](https://github.com/xikhar/papercraft) |
 | [2026-12-04](2026/12/2026-12-04.md) | 102 | 7 | 10 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
 | [2026-12-02](2026/12/2026-12-02.md) | 100 | 11 | 11 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
 | [2026-12-01](2026/12/2026-12-01.md) | 102 | 10 | 11 | 15 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) |
