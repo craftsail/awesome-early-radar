@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-06
+### 最新一期：2026-12-07
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 104 个，细查 20 个，🟢 窗口内 8 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 105 个，细查 20 个，🟢 窗口内 6 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 94.8 | 🆕 🟢 窗口内 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | Freehand is an agent harness that leaves the decisions to th… | 2694 | +2693 |
-| 86 | 🟢 窗口内 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) | Visual Studio Code, rebuilt in Rust | 1292 | +1290 |
-| 85.7 | 🟢 窗口内 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 1328 | +1267 |
-| 85.3 | 🟢 窗口内 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter… | 2279 | +1224 |
-| 83.4 | 🟢 窗口内 | [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | BatteryHub - Rewritten in Rust | 1535 | +1043 |
-| 82.2 | 🟢 窗口内 | [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | Windows shell replacement in Rust: taskbar, file manager, NT… | 2716 | +940 |
-| 79.9 | 🟢 窗口内 | [tshadofr/Leila](https://github.com/tshadofr/Leila) | VI on PC with one click. All the public port work merged wit… | 808 | +776 |
-| 76.2 | 🟢 窗口内 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and mac… | 573 | +573 |
-| 66.2 | 🟡 在降温 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop… | 2937 | +750 |
-| 65.4 | 🟡 在降温 | [sol1560/Captae](https://github.com/sol1560/Captae) | Local media downloader and library for macOS, Windows and Li… | 2054 | +693 |
+| 86.7 | 🟢 窗口内 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) | Visual Studio Code, rebuilt in Rust | 1373 | +1371 |
+| 85.7 | 🟢 窗口内 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 1505 | +1262 |
+| 83.1 | 🟢 窗口内 | [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | Windows shell replacement in Rust: taskbar, file manager, NT… | 2921 | +1020 |
+| 83.1 | 🟢 窗口内 | [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | BatteryHub - Rewritten in Rust | 1606 | +1015 |
+| 80.2 | 🟢 窗口内 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | From-scratch arm64 OS in Rust with a desktop, written entire… | 798 | +798 |
+| 77.7 | 🟢 窗口内 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and mac… | 647 | +647 |
+| 70.6 | 🟡 在降温 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter… | 2469 | +1159 |
+| 62.6 | 🟡 在降温 | [sol1560/Captae](https://github.com/sol1560/Captae) | Local media downloader and library for macOS, Windows and Li… | 2104 | +520 |
+| 60.1 | 🟡 在降温 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows, Linux and Android, with S… | 2431 | +406 |
+| 58.4 | 🟡 在降温 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | Agent skill: turn four pixel art views into fake-3D sprites… | 1659 | +342 |
 
-**🚀 爆发**：[gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) 每天 +3066 · [wrong-nebula/forma](https://github.com/wrong-nebula/forma) 每天 +2898 · [openai/mcpfs](https://github.com/openai/mcpfs) 每天 +452 · [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) 每天 +987 · [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) 每天 +846
+**🚀 爆发**：[larpcity/larp](https://github.com/larpcity/larp) 每天 +3708 · [wrong-nebula/forma](https://github.com/wrong-nebula/forma) 每天 +2576 · [ibelick/skills](https://github.com/ibelick/skills) 每天 +295 · [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) 每天 +1094 · [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) 每天 +936
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 67/110 · 🔴 先核对 33/52 · 🟡 在降温 0/7 · 🔵 已被发现 3/6 · 💤 不活跃 0/1 · 🟢 窗口内 13/32
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 69/112 · 🔴 先核对 35/54 · 🟡 在降温 0/7 · 🔵 已被发现 4/7 · 💤 不活跃 0/1 · 🟢 窗口内 13/32
 
-**趋势**：`claude-code` 29 个 · `codex` 26 个 · `ai-agents` 21 个 · `windows` 19 个 · `agent-skills` 14 个 · `mcp-server` 13 个
+**趋势**：`claude-code` 27 个 · `codex` 24 个 · `ai-agents` 19 个 · `windows` 18 个 · `agent-skills` 14 个 · `mcp-server` 12 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-07](radar/2026/12/2026-12-07.md) | 105 | 8 | 6 | 15 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) |
 | [2026-12-06](radar/2026/12/2026-12-06.md) | 104 | 5 | 8 | 15 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) |
 | [2026-12-05](radar/2026/12/2026-12-05.md) | 103 | 10 | 7 | 15 | [xikhar/papercraft](https://github.com/xikhar/papercraft) |
 | [2026-12-04](radar/2026/12/2026-12-04.md) | 102 | 7 | 10 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
@@ -59,6 +60,5 @@
 | [2026-11-25](radar/2026/11/2026-11-25.md) | 106 | 13 | 11 | 15 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) |
 | [2026-11-24](radar/2026/11/2026-11-24.md) | 104 | 9 | 7 | 15 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) |
 | [2026-11-23](radar/2026/11/2026-11-23.md) | 100 | 6 | 8 | 15 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) |
-| [2026-11-22](radar/2026/11/2026-11-22.md) | 99 | 5 | 8 | 15 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) |
 
 <!-- radar:end -->
