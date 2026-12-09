@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-09](2026/12/2026-12-09.md) | 105 | 6 | 8 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-08](2026/12/2026-12-08.md) | 105 | 15 | 6 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-07](2026/12/2026-12-07.md) | 105 | 8 | 6 | 15 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) |
 | [2026-12-06](2026/12/2026-12-06.md) | 104 | 5 | 8 | 15 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) |
