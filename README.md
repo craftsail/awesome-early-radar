@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-09
+### 最新一期：2026-12-10
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 105 个，细查 20 个，🟢 窗口内 8 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 107 个，细查 20 个，🟢 窗口内 11 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 91.9 | 🟢 窗口内 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | An Agent Skill for making pixel art games and animations | 2126 | +2126 |
-| 86 | 🟢 窗口内 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 📚 《从零开始设计智能体》 | 1294 | +1294 |
-| 84.9 | 🟢 窗口内 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 1691 | +1178 |
-| 83.8 | 🟢 窗口内 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | 1076 | +1076 |
-| 82.9 | 🟢 窗口内 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | The Official Unofficial NVIDIA Windows Driver — 100% Rust, c… | 998 | +998 |
-| 82 | 🟢 窗口内 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | From-scratch arm64 OS in Rust with a desktop, written entire… | 931 | +931 |
-| 79.4 | 🟢 窗口内 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and mac… | 746 | +746 |
-| 77 | 🆕 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Nanolize any repository into a nano one. Half the code, and… | 613 | +613 |
-| 70.2 | 🟡 在降温 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter… | 2944 | +1120 |
-| 63 | 🟡 在降温 | [Avaneesh-Inamdar/Stream-Tube-Desktop](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) | Native YouTube client for Windows, Linux and Android, with S… | 2674 | +543 |
+| 92.7 | 🟢 窗口内 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | An Agent Skill for making pixel art games and animations | 2358 | +2262 |
+| 91.3 | 🟢 窗口内 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompil… | 2015 | +2016 |
+| 89.9 | 🟢 窗口内 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 1798 | +1798 |
+| 87.5 | 🟢 窗口内 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 📚 《从零开始设计智能体》 | 1466 | +1466 |
+| 87.1 | 🟢 窗口内 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local o… | 1424 | +1424 |
+| 85.5 | 🟢 窗口内 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 1861 | +1244 |
+| 84.5 | 🟢 窗口内 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | The Official Unofficial NVIDIA Windows Driver — 100% Rust, c… | 1149 | +1142 |
+| 84.4 | 🟢 窗口内 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP, in Rust. 20x faster tool calls. | 1190 | +1137 |
+| 82.8 | 🟢 窗口内 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | From-scratch arm64 OS in Rust with a desktop, written entire… | 989 | +989 |
+| 80.3 | 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Nanolize any repository into a nano one. Half the code, and… | 802 | +802 |
 
-**🚀 爆发**：[larpcity/larp](https://github.com/larpcity/larp) 每天 +3276 · [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) 每天 +2237 · [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 每天 +2186 · [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) 每天 +1192 · [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) 每天 +874
+**🚀 爆发**：[tiann/iDroid](https://github.com/tiann/iDroid) 每天 +3549 · [larpcity/larp](https://github.com/larpcity/larp) 每天 +2969 · [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 每天 +2142 · [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) 每天 +2093 · [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) 每天 +1934
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 71/114 · 🔴 先核对 36/58 · 🟡 在降温 0/7 · 🔵 已被发现 4/7 · 💤 不活跃 0/1 · 🟢 窗口内 16/35
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 74/117 · 🔴 先核对 36/58 · 🟡 在降温 0/7 · 🔵 已被发现 4/7 · 💤 不活跃 0/1 · 🟢 窗口内 17/38
 
-**趋势**：`claude-code` 28 个 · `codex` 24 个 · `ai-agents` 19 个 · `windows` 17 个 · `agent-skills` 13 个 · `llm` 13 个
+**趋势**：`claude-code` 27 个 · `codex` 23 个 · `ai-agents` 20 个 · `windows` 18 个 · `agent-skills` 14 个 · `typescript` 13 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-10](radar/2026/12/2026-12-10.md) | 107 | 8 | 11 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-09](radar/2026/12/2026-12-09.md) | 105 | 6 | 8 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-08](radar/2026/12/2026-12-08.md) | 105 | 15 | 6 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-07](radar/2026/12/2026-12-07.md) | 105 | 8 | 6 | 15 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) |
@@ -59,6 +60,5 @@
 | [2026-11-28](radar/2026/11/2026-11-28.md) | 104 | 10 | 10 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
 | [2026-11-27](radar/2026/11/2026-11-27.md) | 105 | 9 | 14 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
 | [2026-11-26](radar/2026/11/2026-11-26.md) | 106 | 10 | 14 | 15 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) |
-| [2026-11-25](radar/2026/11/2026-11-25.md) | 106 | 13 | 11 | 15 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) |
 
 <!-- radar:end -->
