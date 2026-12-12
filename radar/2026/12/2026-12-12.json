@@ -1,0 +1,3903 @@
+{
+  "date": "2026-12-12T14:29:27.715640931Z",
+  "params": {
+    "topics": [
+      "agent",
+      "mcp",
+      "rust",
+      "local-first"
+    ],
+    "days": 30,
+    "min_stars": 50,
+    "max_stars": 3000,
+    "deep": 20
+  },
+  "candidates": 104,
+  "repos": [
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "lang": "TypeScript",
+      "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+      "license": "AGPL-3.0",
+      "stars": 2828,
+      "forks": 319,
+      "open_issues": 38,
+      "stars_7d": 2828,
+      "stars_prev_7d": 0,
+      "delta": 389,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        862,
+        1264,
+        611,
+        91
+      ],
+      "from_history": true,
+      "created_at": "2026-12-09T12:17:22Z",
+      "pushed_at": "2026-12-12T13:45:37Z",
+      "age_days": 3,
+      "idle_days": 0,
+      "hn": {
+        "posts": 1,
+        "max_points": 1,
+        "best": "https://news.ycombinator.com/item?id=50849374",
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "matched": [
+        "agent"
+      ],
+      "score": 95.4,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "lang": "Rust",
+      "homepage": "https://zword.to/",
+      "license": "Apache-2.0",
+      "stars": 2617,
+      "forks": 322,
+      "open_issues": 30,
+      "stars_7d": 2618,
+      "stars_prev_7d": 0,
+      "delta": 175,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        635,
+        893,
+        407,
+        366,
+        257,
+        56
+      ],
+      "from_history": true,
+      "created_at": "2026-12-07T06:58:03Z",
+      "pushed_at": "2026-12-10T19:39:23Z",
+      "age_days": 5,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "agent"
+      ],
+      "score": 94.4,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "lang": "TypeScript",
+      "homepage": "https://mr-note.com",
+      "license": "AGPL-3.0",
+      "stars": 2304,
+      "forks": 226,
+      "open_issues": 0,
+      "stars_7d": 2300,
+      "stars_prev_7d": 4,
+      "delta": 842,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        215,
+        108,
+        212,
+        659,
+        37,
+        858,
+        211
+      ],
+      "from_history": true,
+      "created_at": "2026-12-02T12:46:30Z",
+      "pushed_at": "2026-12-09T22:02:40Z",
+      "age_days": 10,
+      "idle_days": 2,
+      "hn": {
+        "posts": 1,
+        "max_points": 3,
+        "best": "https://news.ycombinator.com/item?id=15732269",
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ],
+      "matched": [
+        "mcp"
+      ],
+      "score": 92.9,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "lang": "JavaScript",
+      "homepage": null,
+      "license": "MIT",
+      "stars": 2658,
+      "forks": 208,
+      "open_issues": 5,
+      "stars_7d": 2187,
+      "stars_prev_7d": 471,
+      "delta": 128,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        96,
+        206,
+        169,
+        650,
+        524,
+        435,
+        231,
+        123,
+        183,
+        41
+      ],
+      "from_history": true,
+      "created_at": "2026-12-04T00:52:37Z",
+      "pushed_at": "2026-12-05T21:00:14Z",
+      "age_days": 8,
+      "idle_days": 6,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "agent"
+      ],
+      "score": 92.3,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "lang": "Rust",
+      "homepage": null,
+      "license": "MIT",
+      "stars": 2027,
+      "forks": 132,
+      "open_issues": 40,
+      "stars_7d": 2027,
+      "stars_prev_7d": 0,
+      "delta": 70,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        251,
+        694,
+        767,
+        178,
+        85,
+        19
+      ],
+      "from_history": true,
+      "created_at": "2026-12-06T10:15:16Z",
+      "pushed_at": "2026-12-10T22:21:22Z",
+      "age_days": 6,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "mcp",
+        "rust"
+      ],
+      "score": 91.4,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "desc": "📚 《从零开始设计智能体》",
+      "lang": "Python",
+      "homepage": "http://datawhalechina.github.io/how-agentic/",
+      "license": null,
+      "stars": 1598,
+      "forks": 160,
+      "open_issues": 9,
+      "stars_7d": 1597,
+      "stars_prev_7d": 1,
+      "delta": 50,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        594,
+        420,
+        239,
+        169,
+        104,
+        52,
+        19
+      ],
+      "from_history": true,
+      "created_at": "2026-12-04T11:00:47Z",
+      "pushed_at": "2026-12-10T12:25:52Z",
+      "age_days": 8,
+      "idle_days": 2,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "agent"
+      ],
+      "score": 88.5,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "lang": null,
+      "homepage": null,
+      "license": "MIT",
+      "stars": 1435,
+      "forks": 22,
+      "open_issues": 17,
+      "stars_7d": 1435,
+      "stars_prev_7d": 0,
+      "delta": 2,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        593,
+        231,
+        595,
+        10,
+        6,
+        0
+      ],
+      "from_history": true,
+      "created_at": "2026-12-07T01:16:07Z",
+      "pushed_at": "2026-12-10T18:32:27Z",
+      "age_days": 5,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "matched": [
+        "mcp"
+      ],
+      "score": 87.2,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+      "lang": "Rust",
+      "homepage": null,
+      "license": "Apache-2.0",
+      "stars": 1359,
+      "forks": 100,
+      "open_issues": 3,
+      "stars_7d": 1241,
+      "stars_prev_7d": 118,
+      "delta": 107,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        52,
+        41,
+        25,
+        214,
+        507,
+        219,
+        110,
+        64,
+        112,
+        15
+      ],
+      "from_history": true,
+      "created_at": "2026-12-03T19:33:16Z",
+      "pushed_at": "2026-12-10T15:33:50Z",
+      "age_days": 8,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "matched": [
+        "mcp",
+        "rust"
+      ],
+      "score": 85.5,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "nvdriver/nvdriver-windows",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "lang": "Rust",
+      "homepage": null,
+      "license": null,
+      "stars": 1356,
+      "forks": 70,
+      "open_issues": 52,
+      "stars_7d": 1163,
+      "stars_prev_7d": 193,
+      "delta": 72,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        27,
+        159,
+        281,
+        323,
+        185,
+        108,
+        163,
+        74,
+        29
+      ],
+      "from_history": true,
+      "created_at": "2026-12-03T00:52:13Z",
+      "pushed_at": "2026-12-12T01:17:00Z",
+      "age_days": 9,
+      "idle_days": 0,
+      "hn": {
+        "posts": 1,
+        "max_points": 2,
+        "best": "https://news.ycombinator.com/item?id=50801974",
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 84.7,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "lang": "Rust",
+      "homepage": null,
+      "license": "MIT",
+      "stars": 1019,
+      "forks": 91,
+      "open_issues": 36,
+      "stars_7d": 1019,
+      "stars_prev_7d": 0,
+      "delta": 226,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        317,
+        281,
+        166,
+        211,
+        44
+      ],
+      "from_history": true,
+      "created_at": "2026-12-08T11:07:44Z",
+      "pushed_at": "2026-12-12T13:51:11Z",
+      "age_days": 4,
+      "idle_days": 0,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 83.1,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "lang": "Python",
+      "homepage": "https://nvlabs.github.io/nanolize/",
+      "license": "Apache-2.0",
+      "stars": 989,
+      "forks": 58,
+      "open_issues": 16,
+      "stars_7d": 989,
+      "stars_prev_7d": 0,
+      "delta": 49,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        82,
+        193,
+        305,
+        157,
+        175,
+        66,
+        11
+      ],
+      "from_history": true,
+      "created_at": "2026-12-04T16:03:58Z",
+      "pushed_at": "2026-12-11T21:28:39Z",
+      "age_days": 7,
+      "idle_days": 0,
+      "hn": {
+        "posts": 1,
+        "max_points": 4,
+        "best": "https://news.ycombinator.com/item?id=50810048",
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "matched": [
+        "mcp"
+      ],
+      "score": 82.8,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "lang": "Python",
+      "homepage": null,
+      "license": "MIT",
+      "stars": 982,
+      "forks": 99,
+      "open_issues": 0,
+      "stars_7d": 982,
+      "stars_prev_7d": 0,
+      "delta": 180,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        180,
+        486,
+        288,
+        28
+      ],
+      "from_history": true,
+      "created_at": "2026-12-09T16:31:18Z",
+      "pushed_at": "2026-12-11T01:07:39Z",
+      "age_days": 2,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "agent"
+      ],
+      "score": 82.7,
+      "verdict": "in_window"
+    },
+    {
+      "repo": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "lang": "Rust",
+      "homepage": "https://www.npmjs.com/package/tdl-next",
+      "license": "AGPL-3.0",
+      "stars": 2967,
+      "forks": 59,
+      "open_issues": 0,
+      "stars_7d": 694,
+      "stars_prev_7d": 1539,
+      "delta": 4,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        311,
+        262,
+        259,
+        257,
+        18,
+        104,
+        328,
+        194,
+        216,
+        234,
+        31,
+        12,
+        7,
+        0
+      ],
+      "from_history": true,
+      "created_at": "2026-11-26T17:00:03Z",
+      "pushed_at": "2026-12-12T11:38:49Z",
+      "age_days": 15,
+      "idle_days": 0,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui",
+        "resumable-download",
+        "rust",
+        "tdl",
+        "telegram",
+        "telegram-downloader",
+        "telegram-export",
+        "telegram-uploader",
+        "tui",
+        "uploader"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 65.4,
+      "verdict": "cooling"
+    },
+    {
+      "repo": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "lang": "Rust",
+      "homepage": "https://cpui.io",
+      "license": "Apache-2.0",
+      "stars": 2019,
+      "forks": 113,
+      "open_issues": 5,
+      "stars_7d": 687,
+      "stars_prev_7d": 1321,
+      "delta": 56,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        50,
+        181,
+        175,
+        96,
+        104,
+        472,
+        243,
+        171,
+        96,
+        84,
+        101,
+        155,
+        60,
+        20
+      ],
+      "from_history": true,
+      "created_at": "2026-11-28T09:44:59Z",
+      "pushed_at": "2026-12-12T13:55:06Z",
+      "age_days": 14,
+      "idle_days": 0,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 65.3,
+      "verdict": "cooling"
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "lang": "Rust",
+      "homepage": "https://clipy.online",
+      "license": "Apache-2.0",
+      "stars": 2604,
+      "forks": 4468,
+      "open_issues": 115,
+      "stars_7d": 601,
+      "stars_prev_7d": 1389,
+      "delta": 92,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        892,
+        221,
+        92,
+        49,
+        36,
+        65,
+        34,
+        52,
+        78,
+        90,
+        50,
+        90,
+        197,
+        44
+      ],
+      "from_history": true,
+      "created_at": "2026-11-22T16:08:49Z",
+      "pushed_at": "2026-12-10T23:04:33Z",
+      "age_days": 19,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "video-to-markdown",
+        "windows"
+      ],
+      "matched": [
+        "agent",
+        "rust",
+        "local-first"
+      ],
+      "score": 64.0,
+      "verdict": "cooling"
+    },
+    {
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "desc": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+      "lang": "Rust",
+      "homepage": null,
+      "license": "MIT",
+      "stars": 2779,
+      "forks": 289,
+      "open_issues": 137,
+      "stars_7d": 472,
+      "stars_prev_7d": 500,
+      "delta": 23,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        80,
+        128,
+        75,
+        38,
+        73,
+        38,
+        68,
+        116,
+        183,
+        50,
+        50,
+        37,
+        28,
+        8
+      ],
+      "from_history": true,
+      "created_at": "2026-11-22T18:50:17Z",
+      "pushed_at": "2026-12-08T21:07:49Z",
+      "age_days": 19,
+      "idle_days": 3,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "dearrow",
+        "desktop-app",
+        "gpui",
+        "mpv",
+        "rust",
+        "sponsorblock",
+        "windows",
+        "youtube",
+        "youtube-client"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 61.6,
+      "verdict": "cooling"
+    },
+    {
+      "repo": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "lang": "Rust",
+      "homepage": null,
+      "license": "AGPL-3.0",
+      "stars": 2400,
+      "forks": 289,
+      "open_issues": 13,
+      "stars_7d": 354,
+      "stars_prev_7d": 1180,
+      "delta": 19,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        490,
+        225,
+        126,
+        84,
+        53,
+        125,
+        77,
+        54,
+        103,
+        79,
+        49,
+        35,
+        27,
+        7
+      ],
+      "from_history": true,
+      "created_at": "2026-11-26T17:28:47Z",
+      "pushed_at": "2026-12-03T00:24:39Z",
+      "age_days": 15,
+      "idle_days": 9,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [],
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "matched": [
+        "mcp",
+        "rust"
+      ],
+      "score": 58.7,
+      "verdict": "cooling"
+    },
+    {
+      "repo": "DominikScholz/walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "lang": "TypeScript",
+      "homepage": "https://dominikscholz.github.io/walzer/",
+      "license": "MIT",
+      "stars": 739,
+      "forks": 62,
+      "open_issues": 8,
+      "stars_7d": 739,
+      "stars_prev_7d": 0,
+      "delta": 34,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        130,
+        382,
+        152,
+        35,
+        30,
+        10
+      ],
+      "from_history": true,
+      "created_at": "2026-12-07T22:52:50Z",
+      "pushed_at": "2026-12-11T09:33:58Z",
+      "age_days": 4,
+      "idle_days": 1,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [
+        "一天进了一半以上的 star，但 HN 上没火过"
+      ],
+      "topics": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music",
+        "rust",
+        "typescript",
+        "wasm",
+        "web-audio"
+      ],
+      "matched": [
+        "rust"
+      ],
+      "score": 39.6,
+      "verdict": "check"
+    },
+    {
+      "repo": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "desc": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "lang": null,
+      "homepage": null,
+      "license": "MIT",
+      "stars": 223,
+      "forks": 50,
+      "open_issues": 0,
+      "stars_7d": 223,
+      "stars_prev_7d": 0,
+      "delta": null,
+      "is_new": true,
+      "known": false,
+      "last14": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        223,
+        0
+      ],
+      "from_history": true,
+      "created_at": "2026-12-11T19:20:08Z",
+      "pushed_at": "2026-12-11T21:11:49Z",
+      "age_days": 1,
+      "idle_days": 0,
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "flags": [
+        "一天进了一半以上的 star，但 HN 上没火过"
+      ],
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-first",
+        "local-first-ai",
+        "local-llms",
+        "mistral-ai",
+        "offline-ai",
+        "open-source",
+        "portable-ai"
+      ],
+      "matched": [
+        "local-first"
+      ],
+      "score": 32.5,
+      "verdict": "check"
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "desc": "Honeypots that hack the hacking agent back",
+      "lang": "Python",
+      "homepage": null,
+      "license": null,
+      "stars": 1409,
+      "forks": 413,
+      "open_issues": 4,
+      "stars_7d": 487,
+      "stars_prev_7d": 922,
+      "delta": 17,
+      "is_new": false,
+      "known": false,
+      "last14": [
+        0,
+        123,
+        228,
+        115,
+        176,
+        157,
+        123,
+        187,
+        95,
+        60,
+        67,
+        49,
+        22,
+        7
+      ],
+      "from_history": true,
+      "created_at": "2026-11-30T23:33:35Z",
+      "pushed_at": "2026-12-01T15:02:46Z",
+      "age_days": 11,
+      "idle_days": 10,
+      "hn": {
+        "posts": 1,
+        "max_points": 158,
+        "best": "https://news.ycombinator.com/item?id=50752625",
+        "first_found": "2026-12-03T21:20:34Z"
+      },
+      "flags": [],
+      "topics": [],
+      "matched": [
+        "agent"
+      ],
+      "score": 31.0,
+      "verdict": "discovered"
+    }
+  ],
+  "keyword_trends": [
+    {
+      "name": "agent",
+      "total": 734,
+      "repos": 30,
+      "stars": 39231,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "xikhar/pixelcore",
+        "sai2fast/zword"
+      ]
+    },
+    {
+      "name": "rust",
+      "total": 304,
+      "repos": 30,
+      "stars": 42291,
+      "top": [
+        "beautifulrem/tdl-next",
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "clipy-recorder/clipy"
+      ]
+    },
+    {
+      "name": "mcp",
+      "total": 275,
+      "repos": 30,
+      "stars": 29091,
+      "top": [
+        "sol1560/Captae",
+        "mrnote-ai/MRNote",
+        "QwinkleTee/fastsh"
+      ]
+    },
+    {
+      "name": "local-first",
+      "total": 89,
+      "repos": 30,
+      "stars": 10906,
+      "top": [
+        "clipy-recorder/clipy",
+        "openartifactsai/open-artifacts",
+        "w01fb0ss/PiBot"
+      ]
+    }
+  ],
+  "topic_trends": [
+    {
+      "name": "rust",
+      "total": null,
+      "repos": 32,
+      "stars": 39047,
+      "top": [
+        "beautifulrem/tdl-next",
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "clipy-recorder/clipy"
+      ]
+    },
+    {
+      "name": "mcp",
+      "total": null,
+      "repos": 29,
+      "stars": 23785,
+      "top": [
+        "sol1560/Captae",
+        "mrnote-ai/MRNote",
+        "openartifactsai/open-artifacts"
+      ]
+    },
+    {
+      "name": "claude-code",
+      "total": null,
+      "repos": 27,
+      "stars": 23468,
+      "top": [
+        "clipy-recorder/clipy",
+        "danielwh2/sprite-stacking",
+        "openartifactsai/open-artifacts"
+      ]
+    },
+    {
+      "name": "codex",
+      "total": null,
+      "repos": 23,
+      "stars": 19214,
+      "top": [
+        "clipy-recorder/clipy",
+        "danielwh2/sprite-stacking",
+        "openartifactsai/open-artifacts"
+      ]
+    },
+    {
+      "name": "local-first",
+      "total": null,
+      "repos": 23,
+      "stars": 9291,
+      "top": [
+        "clipy-recorder/clipy",
+        "openartifactsai/open-artifacts",
+        "w01fb0ss/PiBot"
+      ]
+    },
+    {
+      "name": "ai-agents",
+      "total": null,
+      "repos": 22,
+      "stars": 17895,
+      "top": [
+        "clipy-recorder/clipy",
+        "openartifactsai/open-artifacts",
+        "EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "name": "windows",
+      "total": null,
+      "repos": 20,
+      "stars": 21331,
+      "top": [
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "clipy-recorder/clipy",
+        "ferloom/Wireless-Device-Battery-Monitor"
+      ]
+    },
+    {
+      "name": "agent-skills",
+      "total": null,
+      "repos": 15,
+      "stars": 15262,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "danielwh2/sprite-stacking",
+        "openartifactsai/open-artifacts"
+      ]
+    },
+    {
+      "name": "llm",
+      "total": null,
+      "repos": 13,
+      "stars": 9202,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp",
+        "mankidev/antialgorithm"
+      ]
+    },
+    {
+      "name": "mcp-server",
+      "total": null,
+      "repos": 11,
+      "stars": 9986,
+      "top": [
+        "clipy-recorder/clipy",
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "name": "tauri",
+      "total": null,
+      "repos": 11,
+      "stars": 9822,
+      "top": [
+        "clipy-recorder/clipy",
+        "sol1560/Captae",
+        "crafter-station/Muelle"
+      ]
+    },
+    {
+      "name": "desktop-app",
+      "total": null,
+      "repos": 11,
+      "stars": 7921,
+      "top": [
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "w01fb0ss/PiBot",
+        "infinitary-labs/infinitary-apps"
+      ]
+    },
+    {
+      "name": "cursor",
+      "total": null,
+      "repos": 10,
+      "stars": 10707,
+      "top": [
+        "clipy-recorder/clipy",
+        "danielwh2/sprite-stacking",
+        "openartifactsai/open-artifacts"
+      ]
+    },
+    {
+      "name": "macos",
+      "total": null,
+      "repos": 10,
+      "stars": 9303,
+      "top": [
+        "clipy-recorder/clipy",
+        "sunbird-tools/sunbird",
+        "crafter-station/Muelle"
+      ]
+    },
+    {
+      "name": "typescript",
+      "total": null,
+      "repos": 10,
+      "stars": 9291,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "clipy-recorder/clipy",
+        "sherwinvishesh/clara"
+      ]
+    },
+    {
+      "name": "self-hosted",
+      "total": null,
+      "repos": 10,
+      "stars": 5892,
+      "top": [
+        "hyscaler/HyScribe",
+        "w01fb0ss/PiBot",
+        "ankurmans/caldrin-search-oss"
+      ]
+    },
+    {
+      "name": "open-source",
+      "total": null,
+      "repos": 10,
+      "stars": 5457,
+      "top": [
+        "nvdriver/nvdriver-windows",
+        "chanke17/KuroCat",
+        "infinitary-labs/infinitary-apps"
+      ]
+    },
+    {
+      "name": "developer-tools",
+      "total": null,
+      "repos": 9,
+      "stars": 3254,
+      "top": [
+        "sherwinvishesh/clara",
+        "allswebtech/hoprig",
+        "oriliz/agent-crop"
+      ]
+    },
+    {
+      "name": "cli",
+      "total": null,
+      "repos": 7,
+      "stars": 6959,
+      "top": [
+        "beautifulrem/tdl-next",
+        "erkamyaman/sleepytoken",
+        "sherwinvishesh/clara"
+      ]
+    },
+    {
+      "name": "ai-agent",
+      "total": null,
+      "repos": 7,
+      "stars": 6483,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "w01fb0ss/PiBot",
+        "sarvarbekabdupattoyev/dictator-win"
+      ]
+    },
+    {
+      "name": "model-context-protocol",
+      "total": null,
+      "repos": 7,
+      "stars": 5925,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp",
+        "sherwinvishesh/clara"
+      ]
+    },
+    {
+      "name": "react",
+      "total": null,
+      "repos": 7,
+      "stars": 5008,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "sresarehumantoo/ARTEX-CC",
+        "matheusmongarde/zapflow"
+      ]
+    },
+    {
+      "name": "coding-agent",
+      "total": null,
+      "repos": 7,
+      "stars": 4458,
+      "top": [
+        "openartifactsai/open-artifacts",
+        "w01fb0ss/PiBot",
+        "andrewngcanton-gif/MCP-SuperAssistant-G"
+      ]
+    },
+    {
+      "name": "privacy",
+      "total": null,
+      "repos": 7,
+      "stars": 3959,
+      "top": [
+        "clipy-recorder/clipy",
+        "SilverFeit/StikSound",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "claude",
+      "total": null,
+      "repos": 6,
+      "stars": 4443,
+      "top": [
+        "EL4CTEO/rust-blender-mcp",
+        "infinitary-labs/infinitary-apps",
+        "lumtekvn/lumreels"
+      ]
+    },
+    {
+      "name": "coding-agents",
+      "total": null,
+      "repos": 6,
+      "stars": 4388,
+      "top": [
+        "erkamyaman/sleepytoken",
+        "sherwinvishesh/clara",
+        "NVlabs/nanolize"
+      ]
+    },
+    {
+      "name": "whisper",
+      "total": null,
+      "repos": 6,
+      "stars": 3599,
+      "top": [
+        "tarpetos/mimvox",
+        "sarvarbekabdupattoyev/dictator-win",
+        "lynote-ai/local-ai-note-taker"
+      ]
+    },
+    {
+      "name": "antigravity",
+      "total": null,
+      "repos": 6,
+      "stars": 2428,
+      "top": [
+        "w01fb0ss/PiBot",
+        "mocasus/unprompted",
+        "ichikuruma22-star/agent-hub"
+      ]
+    },
+    {
+      "name": "ai-coding",
+      "total": null,
+      "repos": 6,
+      "stars": 1659,
+      "top": [
+        "allswebtech/hoprig",
+        "oriliz/agent-crop",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "gpui",
+      "total": null,
+      "repos": 5,
+      "stars": 6032,
+      "top": [
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "tweak-for-me/impulse",
+        "midudev/midulive"
+      ]
+    },
+    {
+      "name": "ai",
+      "total": null,
+      "repos": 5,
+      "stars": 4535,
+      "top": [
+        "mrnote-ai/MRNote",
+        "erkamyaman/sleepytoken",
+        "DominikScholz/walzer"
+      ]
+    },
+    {
+      "name": "linux",
+      "total": null,
+      "repos": 5,
+      "stars": 4249,
+      "top": [
+        "sunbird-tools/sunbird",
+        "chanke17/KuroCat",
+        "VRonGitHub/RustCord"
+      ]
+    },
+    {
+      "name": "multi-agent",
+      "total": null,
+      "repos": 5,
+      "stars": 2644,
+      "top": [
+        "w01fb0ss/PiBot",
+        "infinitary-labs/infinitary-apps",
+        "Johnson-Durui/ApexCluster"
+      ]
+    },
+    {
+      "name": "gamedev",
+      "total": null,
+      "repos": 4,
+      "stars": 5328,
+      "top": [
+        "danielwh2/sprite-stacking",
+        "EL4CTEO/rust-blender-mcp",
+        "kociden/sakurai-skill"
+      ]
+    },
+    {
+      "name": "security",
+      "total": null,
+      "repos": 4,
+      "stars": 3207,
+      "top": [
+        "erkamyaman/safe-anything",
+        "hyscaler/HyScribe",
+        "CybeDefend/cybedefend"
+      ]
+    },
+    {
+      "name": "speech-to-text",
+      "total": null,
+      "repos": 4,
+      "stars": 2615,
+      "top": [
+        "tarpetos/mimvox",
+        "lynote-ai/local-ai-note-taker",
+        "Niruthiya04/echomind-voice-assistant"
+      ]
+    },
+    {
+      "name": "dsh-plugin",
+      "total": null,
+      "repos": 4,
+      "stars": 2598,
+      "top": [
+        "openartifactsai/open-artifacts",
+        "meka-im/google-trends-for-agent",
+        "oriliz/agent-crop"
+      ]
+    },
+    {
+      "name": "ollama",
+      "total": null,
+      "repos": 4,
+      "stars": 1893,
+      "top": [
+        "w01fb0ss/PiBot",
+        "ysunyang4/Nexus",
+        "John201-del/phrasesplice"
+      ]
+    },
+    {
+      "name": "opencode",
+      "total": null,
+      "repos": 4,
+      "stars": 1847,
+      "top": [
+        "w01fb0ss/PiBot",
+        "allswebtech/hoprig",
+        "ichikuruma22-star/agent-hub"
+      ]
+    },
+    {
+      "name": "sqlite",
+      "total": null,
+      "repos": 4,
+      "stars": 1441,
+      "top": [
+        "matheusmongarde/zapflow",
+        "theNetworkChuck/the-burrow",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "llama-cpp",
+      "total": null,
+      "repos": 4,
+      "stars": 1326,
+      "top": [
+        "scarletkc/colab-playground",
+        "lynote-ai/local-ai-note-taker",
+        "MANMAY01-bug/local-llm-chat-ui"
+      ]
+    },
+    {
+      "name": "deepseek-harness",
+      "total": null,
+      "repos": 4,
+      "stars": 1238,
+      "top": [
+        "meka-im/google-trends-for-agent",
+        "oriliz/agent-crop",
+        "renjiegod/godbot"
+      ]
+    },
+    {
+      "name": "claude-code-plugin",
+      "total": null,
+      "repos": 3,
+      "stars": 5100,
+      "top": [
+        "clipy-recorder/clipy",
+        "mankidev/antialgorithm",
+        "erkamyaman/safe-anything"
+      ]
+    },
+    {
+      "name": "cloudflare-workers",
+      "total": null,
+      "repos": 3,
+      "stars": 4126,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "ankurmans/caldrin-search-oss",
+        "ankurmans/vertov-screen-recorder"
+      ]
+    },
+    {
+      "name": "gemini",
+      "total": null,
+      "repos": 3,
+      "stars": 3970,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "andrewngcanton-gif/MCP-SuperAssistant-G",
+        "Johnson-Durui/ApexCluster"
+      ]
+    },
+    {
+      "name": "markdown",
+      "total": null,
+      "repos": 3,
+      "stars": 3498,
+      "top": [
+        "mrnote-ai/MRNote",
+        "sherwinvishesh/clara",
+        "Papeliz/Papeliz-App"
+      ]
+    },
+    {
+      "name": "screen-recorder",
+      "total": null,
+      "repos": 3,
+      "stars": 3340,
+      "top": [
+        "clipy-recorder/clipy",
+        "ankurmans/vertov-screen-recorder",
+        "k7airos/PastePlus"
+      ]
+    },
+    {
+      "name": "seo",
+      "total": null,
+      "repos": 3,
+      "stars": 2316,
+      "top": [
+        "boringmarketer/boring-marketing-skills",
+        "ankurmans/caldrin-search-oss",
+        "meka-im/google-trends-for-agent"
+      ]
+    },
+    {
+      "name": "ios",
+      "total": null,
+      "repos": 3,
+      "stars": 2237,
+      "top": [
+        "sunbird-tools/sunbird",
+        "Developing-Gamer/agent-sim",
+        "locvel/voite"
+      ]
+    },
+    {
+      "name": "reverse-engineering",
+      "total": null,
+      "repos": 3,
+      "stars": 2184,
+      "top": [
+        "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+        "erkamyaman/rea-games",
+        "brunnojob/ForgeScope"
+      ]
+    },
+    {
+      "name": "native-app",
+      "total": null,
+      "repos": 3,
+      "stars": 2163,
+      "top": [
+        "chanke17/KuroCat",
+        "VRonGitHub/RustCord",
+        "itsflownium/mercury-hermes-rust-rewrite"
+      ]
+    },
+    {
+      "name": "ai-assistant",
+      "total": null,
+      "repos": 3,
+      "stars": 1794,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "Papeliz/Papeliz-App",
+        "itsflownium/mercury-hermes-rust-rewrite"
+      ]
+    },
+    {
+      "name": "hermes-agent",
+      "total": null,
+      "repos": 3,
+      "stars": 1723,
+      "top": [
+        "sarvarbekabdupattoyev/dictator-win",
+        "mocasus/unprompted",
+        "itsflownium/mercury-hermes-rust-rewrite"
+      ]
+    },
+    {
+      "name": "android",
+      "total": null,
+      "repos": 3,
+      "stars": 1700,
+      "top": [
+        "sunbird-tools/sunbird",
+        "Papeliz/Papeliz-App",
+        "locvel/voite"
+      ]
+    },
+    {
+      "name": "grok",
+      "total": null,
+      "repos": 3,
+      "stars": 1634,
+      "top": [
+        "erkamyaman/sleepytoken",
+        "Johnson-Durui/ApexCluster",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "agent-orchestration",
+      "total": null,
+      "repos": 3,
+      "stars": 1468,
+      "top": [
+        "infinitary-labs/infinitary-apps",
+        "Johnson-Durui/ApexCluster",
+        "renjiegod/godbot"
+      ]
+    },
+    {
+      "name": "alpaca",
+      "total": null,
+      "repos": 3,
+      "stars": 1343,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "jackson-cmd/risk-aware-trading-agents",
+        "chakrabortypratham5-cmyk/options-commander"
+      ]
+    },
+    {
+      "name": "python",
+      "total": null,
+      "repos": 3,
+      "stars": 1170,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "oriliz/agent-crop",
+        "brunnojob/ForgeScope"
+      ]
+    },
+    {
+      "name": "local-ai",
+      "total": null,
+      "repos": 3,
+      "stars": 1001,
+      "top": [
+        "ysunyang4/Nexus",
+        "lynote-ai/local-ai-note-taker",
+        "MANMAY01-bug/local-llm-chat-ui"
+      ]
+    },
+    {
+      "name": "byok",
+      "total": null,
+      "repos": 3,
+      "stars": 510,
+      "top": [
+        "Papeliz/Papeliz-App",
+        "duyunzhoudyz/CV-Tailor",
+        "minhdevtry/agy-byom"
+      ]
+    },
+    {
+      "name": "downloader",
+      "total": null,
+      "repos": 2,
+      "stars": 5367,
+      "top": [
+        "beautifulrem/tdl-next",
+        "sol1560/Captae"
+      ]
+    },
+    {
+      "name": "vtuber",
+      "total": null,
+      "repos": 2,
+      "stars": 3969,
+      "top": [
+        "Misakago/langcore-live2d-studio",
+        "chanke17/KuroCat"
+      ]
+    },
+    {
+      "name": "telegram",
+      "total": null,
+      "repos": 2,
+      "stars": 3793,
+      "top": [
+        "beautifulrem/tdl-next",
+        "sarvarbekabdupattoyev/dictator-win"
+      ]
+    },
+    {
+      "name": "youtube",
+      "total": null,
+      "repos": 2,
+      "stars": 3534,
+      "top": [
+        "Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "midudev/midulive"
+      ]
+    },
+    {
+      "name": "rdna2",
+      "total": null,
+      "repos": 2,
+      "stars": 2848,
+      "top": [
+        "zortos293/XSEmu",
+        "Ahmet-Dedeler/awesome-gta6-reverse-engineering"
+      ]
+    },
+    {
+      "name": "xbox-series",
+      "total": null,
+      "repos": 2,
+      "stars": 2848,
+      "top": [
+        "zortos293/XSEmu",
+        "Ahmet-Dedeler/awesome-gta6-reverse-engineering"
+      ]
+    },
+    {
+      "name": "transcription",
+      "total": null,
+      "repos": 2,
+      "stars": 2833,
+      "top": [
+        "clipy-recorder/clipy",
+        "lynote-ai/local-ai-note-taker"
+      ]
+    },
+    {
+      "name": "3d-modeling",
+      "total": null,
+      "repos": 2,
+      "stars": 2794,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "name": "blender",
+      "total": null,
+      "repos": 2,
+      "stars": 2794,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "name": "blender-addon",
+      "total": null,
+      "repos": 2,
+      "stars": 2794,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "EL4CTEO/rust-blender-mcp"
+      ]
+    },
+    {
+      "name": "desktop",
+      "total": null,
+      "repos": 2,
+      "stars": 2774,
+      "top": [
+        "tarpetos/mimvox",
+        "alztrk/opentaskbar"
+      ]
+    },
+    {
+      "name": "taskbar",
+      "total": null,
+      "repos": 2,
+      "stars": 2627,
+      "top": [
+        "ferloom/Wireless-Device-Battery-Monitor",
+        "alztrk/opentaskbar"
+      ]
+    },
+    {
+      "name": "mobile",
+      "total": null,
+      "repos": 2,
+      "stars": 2575,
+      "top": [
+        "tarpetos/mimvox",
+        "allswebtech/hoprig"
+      ]
+    },
+    {
+      "name": "ai-security",
+      "total": null,
+      "repos": 2,
+      "stars": 2530,
+      "top": [
+        "ThreatDefence/agentic-attack-detections",
+        "sresarehumantoo/ARTEX-CC"
+      ]
+    },
+    {
+      "name": "knowledge-base",
+      "total": null,
+      "repos": 2,
+      "stars": 2494,
+      "top": [
+        "mrnote-ai/MRNote",
+        "Papeliz/Papeliz-App"
+      ]
+    },
+    {
+      "name": "xbox",
+      "total": null,
+      "repos": 2,
+      "stars": 2485,
+      "top": [
+        "zortos293/XSEmu",
+        "tshadofr/Leila"
+      ]
+    },
+    {
+      "name": "docx",
+      "total": null,
+      "repos": 2,
+      "stars": 2467,
+      "top": [
+        "mrnote-ai/MRNote",
+        "duyunzhoudyz/CV-Tailor"
+      ]
+    },
+    {
+      "name": "automation",
+      "total": null,
+      "repos": 2,
+      "stars": 2454,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "erkamyaman/sleepytoken"
+      ]
+    },
+    {
+      "name": "3d",
+      "total": null,
+      "repos": 2,
+      "stars": 2357,
+      "top": [
+        "EL4CTEO/rust-blender-mcp",
+        "Moh4696/inkworks-skill"
+      ]
+    },
+    {
+      "name": "webassembly",
+      "total": null,
+      "repos": 2,
+      "stars": 2335,
+      "top": [
+        "sunbird-tools/sunbird",
+        "hyscaler/HyScribe"
+      ]
+    },
+    {
+      "name": "multilingual",
+      "total": null,
+      "repos": 2,
+      "stars": 2301,
+      "top": [
+        "tarpetos/mimvox",
+        "lynote-ai/local-ai-note-taker"
+      ]
+    },
+    {
+      "name": "offline",
+      "total": null,
+      "repos": 2,
+      "stars": 2270,
+      "top": [
+        "tarpetos/mimvox",
+        "brickpigeonport/LocalSend-Connect"
+      ]
+    },
+    {
+      "name": "discord",
+      "total": null,
+      "repos": 2,
+      "stars": 2212,
+      "top": [
+        "sunbird-tools/sunbird",
+        "VRonGitHub/RustCord"
+      ]
+    },
+    {
+      "name": "ui-design",
+      "total": null,
+      "repos": 2,
+      "stars": 2085,
+      "top": [
+        "mankidev/antialgorithm",
+        "mocasus/unprompted"
+      ]
+    },
+    {
+      "name": "gpu",
+      "total": null,
+      "repos": 2,
+      "stars": 2067,
+      "top": [
+        "nvdriver/nvdriver-windows",
+        "scarletkc/colab-playground"
+      ]
+    },
+    {
+      "name": "rea",
+      "total": null,
+      "repos": 2,
+      "stars": 1950,
+      "top": [
+        "erkamyaman/safe-anything",
+        "erkamyaman/rea-games"
+      ]
+    },
+    {
+      "name": "launcher",
+      "total": null,
+      "repos": 2,
+      "stars": 1929,
+      "top": [
+        "dazacode/vilauncher",
+        "tshadofr/Leila"
+      ]
+    },
+    {
+      "name": "computer-use",
+      "total": null,
+      "repos": 2,
+      "stars": 1787,
+      "top": [
+        "w01fb0ss/PiBot",
+        "sarvarbekabdupattoyev/dictator-win"
+      ]
+    },
+    {
+      "name": "mcp-apps",
+      "total": null,
+      "repos": 2,
+      "stars": 1733,
+      "top": [
+        "openartifactsai/open-artifacts",
+        "ichikuruma22-star/agent-hub"
+      ]
+    },
+    {
+      "name": "devsecops",
+      "total": null,
+      "repos": 2,
+      "stars": 1687,
+      "top": [
+        "erkamyaman/safe-anything",
+        "CybeDefend/cybedefend"
+      ]
+    },
+    {
+      "name": "sast",
+      "total": null,
+      "repos": 2,
+      "stars": 1687,
+      "top": [
+        "erkamyaman/safe-anything",
+        "CybeDefend/cybedefend"
+      ]
+    },
+    {
+      "name": "vulnerability-scanner",
+      "total": null,
+      "repos": 2,
+      "stars": 1683,
+      "top": [
+        "erkamyaman/safe-anything",
+        "sresarehumantoo/ARTEX-CC"
+      ]
+    },
+    {
+      "name": "godot",
+      "total": null,
+      "repos": 2,
+      "stars": 1665,
+      "top": [
+        "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "erkamyaman/rea-games"
+      ]
+    },
+    {
+      "name": "local-llm",
+      "total": null,
+      "repos": 2,
+      "stars": 1598,
+      "top": [
+        "liebridunin1973/meshmuse",
+        "Niruthiya04/echomind-voice-assistant"
+      ]
+    },
+    {
+      "name": "claude-skills",
+      "total": null,
+      "repos": 2,
+      "stars": 1575,
+      "top": [
+        "mankidev/antialgorithm",
+        "EnesKeremAYDIN/SeniorMode"
+      ]
+    },
+    {
+      "name": "video-generation",
+      "total": null,
+      "repos": 2,
+      "stars": 1554,
+      "top": [
+        "JamesDimachkie/make-the-film",
+        "lumtekvn/lumreels"
+      ]
+    },
+    {
+      "name": "testing",
+      "total": null,
+      "repos": 2,
+      "stars": 1538,
+      "top": [
+        "erkamyaman/rea-games",
+        "Developing-Gamer/agent-sim"
+      ]
+    },
+    {
+      "name": "kanban",
+      "total": null,
+      "repos": 2,
+      "stars": 1534,
+      "top": [
+        "sherwinvishesh/clara",
+        "matheusmongarde/zapflow"
+      ]
+    },
+    {
+      "name": "llm-agents",
+      "total": null,
+      "repos": 2,
+      "stars": 1405,
+      "top": [
+        "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "jackson-cmd/risk-aware-trading-agents"
+      ]
+    },
+    {
+      "name": "cpp",
+      "total": null,
+      "repos": 2,
+      "stars": 1367,
+      "top": [
+        "chanke17/KuroCat",
+        "John201-del/phrasesplice"
+      ]
+    },
+    {
+      "name": "git-worktree",
+      "total": null,
+      "repos": 2,
+      "stars": 1340,
+      "top": [
+        "sherwinvishesh/clara",
+        "Johnson-Durui/ApexCluster"
+      ]
+    },
+    {
+      "name": "swift",
+      "total": null,
+      "repos": 2,
+      "stars": 1292,
+      "top": [
+        "chanke17/KuroCat",
+        "k7airos/PastePlus"
+      ]
+    },
+    {
+      "name": "gemini-cli",
+      "total": null,
+      "repos": 2,
+      "stars": 1234,
+      "top": [
+        "erkamyaman/sleepytoken",
+        "ichikuruma22-star/agent-hub"
+      ]
+    },
+    {
+      "name": "financial-news",
+      "total": null,
+      "repos": 2,
+      "stars": 1180,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "jackson-cmd/risk-aware-trading-agents"
+      ]
+    },
+    {
+      "name": "paper-trading",
+      "total": null,
+      "repos": 2,
+      "stars": 1180,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "jackson-cmd/risk-aware-trading-agents"
+      ]
+    },
+    {
+      "name": "risk-management",
+      "total": null,
+      "repos": 2,
+      "stars": 1180,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "jackson-cmd/risk-aware-trading-agents"
+      ]
+    },
+    {
+      "name": "productivity",
+      "total": null,
+      "repos": 2,
+      "stars": 1170,
+      "top": [
+        "erkamyaman/sleepytoken",
+        "k7airos/PastePlus"
+      ]
+    },
+    {
+      "name": "chrome-extension",
+      "total": null,
+      "repos": 2,
+      "stars": 1141,
+      "top": [
+        "andrewngcanton-gif/MCP-SuperAssistant-G",
+        "SilverFeit/StikSound"
+      ]
+    },
+    {
+      "name": "acp",
+      "total": null,
+      "repos": 2,
+      "stars": 1119,
+      "top": [
+        "w01fb0ss/PiBot",
+        "EveningStudy/verre"
+      ]
+    },
+    {
+      "name": "nodejs",
+      "total": null,
+      "repos": 2,
+      "stars": 1033,
+      "top": [
+        "matheusmongarde/zapflow",
+        "allswebtech/hoprig"
+      ]
+    },
+    {
+      "name": "electron-alternative",
+      "total": null,
+      "repos": 2,
+      "stars": 1022,
+      "top": [
+        "VRonGitHub/RustCord",
+        "itsflownium/mercury-hermes-rust-rewrite"
+      ]
+    },
+    {
+      "name": "dashboard",
+      "total": null,
+      "repos": 2,
+      "stars": 920,
+      "top": [
+        "allswebtech/hoprig",
+        "theNetworkChuck/the-burrow"
+      ]
+    },
+    {
+      "name": "accessibility",
+      "total": null,
+      "repos": 2,
+      "stars": 891,
+      "top": [
+        "mocasus/unprompted",
+        "Niruthiya04/echomind-voice-assistant"
+      ]
+    },
+    {
+      "name": "tailwindcss",
+      "total": null,
+      "repos": 2,
+      "stars": 891,
+      "top": [
+        "mocasus/unprompted",
+        "duyunzhoudyz/CV-Tailor"
+      ]
+    },
+    {
+      "name": "openai",
+      "total": null,
+      "repos": 2,
+      "stars": 866,
+      "top": [
+        "matheusmongarde/zapflow",
+        "Johnson-Durui/ApexCluster"
+      ]
+    },
+    {
+      "name": "whatsapp",
+      "total": null,
+      "repos": 2,
+      "stars": 865,
+      "top": [
+        "matheusmongarde/zapflow",
+        "SilverFeit/StikSound"
+      ]
+    },
+    {
+      "name": "fastapi",
+      "total": null,
+      "repos": 2,
+      "stars": 792,
+      "top": [
+        "jackson-cmd/zeus-options-terminal",
+        "chakrabortypratham5-cmyk/options-commander"
+      ]
+    },
+    {
+      "name": "chatbot",
+      "total": null,
+      "repos": 2,
+      "stars": 753,
+      "top": [
+        "matheusmongarde/zapflow",
+        "MANMAY01-bug/local-llm-chat-ui"
+      ]
+    },
+    {
+      "name": "web-ui",
+      "total": null,
+      "repos": 2,
+      "stars": 712,
+      "top": [
+        "sresarehumantoo/ARTEX-CC",
+        "duzhenxun/pop-agent"
+      ]
+    },
+    {
+      "name": "golang",
+      "total": null,
+      "repos": 2,
+      "stars": 701,
+      "top": [
+        "sresarehumantoo/ARTEX-CC",
+        "minhdevtry/agy-byom"
+      ]
+    },
+    {
+      "name": "llm-gateway",
+      "total": null,
+      "repos": 2,
+      "stars": 660,
+      "top": [
+        "allswebtech/hoprig",
+        "minhdevtry/agy-byom"
+      ]
+    },
+    {
+      "name": "devtools",
+      "total": null,
+      "repos": 2,
+      "stars": 623,
+      "top": [
+        "oriliz/agent-crop",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "observability",
+      "total": null,
+      "repos": 2,
+      "stars": 623,
+      "top": [
+        "oriliz/agent-crop",
+        "KIvanow/sessionly"
+      ]
+    },
+    {
+      "name": "code-review",
+      "total": null,
+      "repos": 2,
+      "stars": 533,
+      "top": [
+        "Johnson-Durui/ApexCluster",
+        "brunnojob/ForgeScope"
+      ]
+    },
+    {
+      "name": "deepseek",
+      "total": null,
+      "repos": 2,
+      "stars": 493,
+      "top": [
+        "Johnson-Durui/ApexCluster",
+        "minhdevtry/agy-byom"
+      ]
+    },
+    {
+      "name": "offline-first",
+      "total": null,
+      "repos": 2,
+      "stars": 486,
+      "top": [
+        "SilverFeit/StikSound",
+        "locvel/voite"
+      ]
+    },
+    {
+      "name": "gemini-cli-extension",
+      "total": null,
+      "repos": 2,
+      "stars": 433,
+      "top": [
+        "EnesKeremAYDIN/SeniorMode",
+        "ichikuruma22-star/agent-hub"
+      ]
+    },
+    {
+      "name": "career",
+      "total": null,
+      "repos": 2,
+      "stars": 413,
+      "top": [
+        "banbanzhige/zeqi",
+        "duyunzhoudyz/CV-Tailor"
+      ]
+    },
+    {
+      "name": "job-search",
+      "total": null,
+      "repos": 2,
+      "stars": 413,
+      "top": [
+        "banbanzhige/zeqi",
+        "duyunzhoudyz/CV-Tailor"
+      ]
+    },
+    {
+      "name": "resume",
+      "total": null,
+      "repos": 2,
+      "stars": 413,
+      "top": [
+        "banbanzhige/zeqi",
+        "duyunzhoudyz/CV-Tailor"
+      ]
+    },
+    {
+      "name": "rag",
+      "total": null,
+      "repos": 2,
+      "stars": 372,
+      "top": [
+        "Domush/antigravity-plugin-context-mode",
+        "Niruthiya04/echomind-voice-assistant"
+      ]
+    },
+    {
+      "name": "cross-platform",
+      "total": null,
+      "repos": 2,
+      "stars": 367,
+      "top": [
+        "brickpigeonport/LocalSend-Connect",
+        "itsflownium/mercury-hermes-rust-rewrite"
+      ]
+    },
+    {
+      "name": "flutter",
+      "total": null,
+      "repos": 2,
+      "stars": 349,
+      "top": [
+        "brickpigeonport/LocalSend-Connect",
+        "locvel/voite"
+      ]
+    },
+    {
+      "name": "google-antigravity",
+      "total": null,
+      "repos": 2,
+      "stars": 331,
+      "top": [
+        "renjiegod/godbot",
+        "minhdevtry/agy-byom"
+      ]
+    }
+  ],
+  "languages": [
+    [
+      "Rust",
+      37
+    ],
+    [
+      "TypeScript",
+      21
+    ],
+    [
+      "Python",
+      16
+    ],
+    [
+      "JavaScript",
+      11
+    ],
+    [
+      "Go",
+      4
+    ],
+    [
+      "HTML",
+      4
+    ],
+    [
+      "C++",
+      2
+    ],
+    [
+      "Java",
+      2
+    ],
+    [
+      "C#",
+      1
+    ],
+    [
+      "Dart",
+      1
+    ],
+    [
+      "Swift",
+      1
+    ]
+  ],
+  "show_hn": [
+    {
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "points": 552,
+      "comments": 114,
+      "hn": "https://news.ycombinator.com/item?id=50799160",
+      "created_at": "2026-12-07T19:11:24Z"
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "points": 315,
+      "comments": 74,
+      "hn": "https://news.ycombinator.com/item?id=50838363",
+      "created_at": "2026-12-10T14:04:33Z"
+    },
+    {
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "points": 196,
+      "comments": 33,
+      "hn": "https://news.ycombinator.com/item?id=50807506",
+      "created_at": "2026-12-08T12:47:49Z"
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "points": 176,
+      "comments": 20,
+      "hn": "https://news.ycombinator.com/item?id=50788058",
+      "created_at": "2026-12-06T21:36:50Z"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "points": 156,
+      "comments": 52,
+      "hn": "https://news.ycombinator.com/item?id=50792969",
+      "created_at": "2026-12-07T09:06:16Z"
+    },
+    {
+      "title": "Show HN: A map of where your savings would last a lifetime",
+      "url": "https://wheretoretire.app",
+      "points": 133,
+      "comments": 101,
+      "hn": "https://news.ycombinator.com/item?id=50798894",
+      "created_at": "2026-12-07T18:50:29Z"
+    },
+    {
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "url": "https://seg6.space/underlay/",
+      "points": 104,
+      "comments": 54,
+      "hn": "https://news.ycombinator.com/item?id=50848651",
+      "created_at": "2026-12-11T04:39:47Z"
+    },
+    {
+      "title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "points": 100,
+      "comments": 33,
+      "hn": "https://news.ycombinator.com/item?id=50782864",
+      "created_at": "2026-12-06T11:01:42Z"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "points": 86,
+      "comments": 27,
+      "hn": "https://news.ycombinator.com/item?id=50861666",
+      "created_at": "2026-12-12T01:34:36Z"
+    },
+    {
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "points": 82,
+      "comments": 22,
+      "hn": "https://news.ycombinator.com/item?id=50803342",
+      "created_at": "2026-12-08T01:55:52Z"
+    },
+    {
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "points": 81,
+      "comments": 46,
+      "hn": "https://news.ycombinator.com/item?id=50840628",
+      "created_at": "2026-12-10T16:47:56Z"
+    },
+    {
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "points": 78,
+      "comments": 16,
+      "hn": "https://news.ycombinator.com/item?id=50774390",
+      "created_at": "2026-12-05T15:20:15Z"
+    },
+    {
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "points": 69,
+      "comments": 19,
+      "hn": "https://news.ycombinator.com/item?id=50833907",
+      "created_at": "2026-12-10T05:26:16Z"
+    },
+    {
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "url": "https://www.isochrone.dk/",
+      "points": 61,
+      "comments": 9,
+      "hn": "https://news.ycombinator.com/item?id=50839235",
+      "created_at": "2026-12-10T15:10:29Z"
+    },
+    {
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "url": "https://github.com/olegantonyan/discfw",
+      "points": 59,
+      "comments": 30,
+      "hn": "https://news.ycombinator.com/item?id=50777569",
+      "created_at": "2026-12-05T20:37:56Z"
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "points": 58,
+      "comments": 36,
+      "hn": "https://news.ycombinator.com/item?id=50807502",
+      "created_at": "2026-12-08T12:47:36Z"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "points": 57,
+      "comments": 39,
+      "hn": "https://news.ycombinator.com/item?id=50802246",
+      "created_at": "2026-12-07T23:38:36Z"
+    },
+    {
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+      "url": "https://github-unwrapped.netlify.app",
+      "points": 57,
+      "comments": 35,
+      "hn": "https://news.ycombinator.com/item?id=50854266",
+      "created_at": "2026-12-11T15:19:34Z"
+    },
+    {
+      "title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "url": "https://muscle.fyi/",
+      "points": 56,
+      "comments": 18,
+      "hn": "https://news.ycombinator.com/item?id=50837739",
+      "created_at": "2026-12-10T13:10:02Z"
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "points": 55,
+      "comments": 24,
+      "hn": "https://news.ycombinator.com/item?id=50864434",
+      "created_at": "2026-12-12T10:35:10Z"
+    }
+  ],
+  "papers": [
+    {
+      "id": "2612.15631",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "upvotes": 54,
+      "repo": "https://github.com/QwenLM/Qwen-SVG",
+      "repo_stars": 2667,
+      "project_page": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+      "tldr": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform.",
+      "url": "https://huggingface.co/papers/2612.15631"
+    },
+    {
+      "id": "2612.02442",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "upvotes": 119,
+      "repo": "https://github.com/microsoft/FreeHand",
+      "repo_stars": 10700,
+      "project_page": "https://microsoft.github.io/FreeHand/",
+      "tldr": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
+      "url": "https://huggingface.co/papers/2612.02442"
+    },
+    {
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "upvotes": 196,
+      "repo": "https://github.com/shengshu-ai/Vidu-S3",
+      "repo_stars": 1469,
+      "project_page": "https://github.com/shengshu-ai/Vidu-S3",
+      "tldr": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction.",
+      "url": "https://huggingface.co/papers/2612.05429"
+    },
+    {
+      "id": "2612.10354",
+      "title": "Nanolize Code with Agents",
+      "upvotes": 24,
+      "repo": "https://github.com/NVlabs/nanolize",
+      "repo_stars": 983,
+      "project_page": "https://nvlabs.github.io/nanolize/",
+      "tldr": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth.",
+      "url": "https://huggingface.co/papers/2612.10354"
+    },
+    {
+      "id": "2610.14224",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "upvotes": 82,
+      "repo": "https://github.com/google-research/harness2",
+      "repo_stars": 28118,
+      "project_page": "https://harness2.github.io/",
+      "tldr": "Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers.",
+      "url": "https://huggingface.co/papers/2610.14224"
+    },
+    {
+      "id": "2612.02332",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "upvotes": 15,
+      "repo": "https://github.com/LumineResearch/Lumine2",
+      "repo_stars": 2082,
+      "project_page": "https://www.lumine2-ai.org/",
+      "tldr": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds.",
+      "url": "https://huggingface.co/papers/2612.02332"
+    },
+    {
+      "id": "2612.01618",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "upvotes": 61,
+      "repo": "https://github.com/WeChatCV/WeGen2",
+      "repo_stars": 517,
+      "project_page": "https://wechatcv.github.io/WeGen2/",
+      "tldr": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+      "url": "https://huggingface.co/papers/2612.01618"
+    },
+    {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "upvotes": 35,
+      "repo": "https://github.com/Hongyang-Du/code_as_pixels",
+      "repo_stars": 229,
+      "project_page": "https://hongyang-du.github.io/code_as_pixels/",
+      "tldr": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "url": "https://huggingface.co/papers/2612.17346"
+    },
+    {
+      "id": "2412.20138",
+      "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+      "upvotes": 177,
+      "repo": "https://github.com/tauricresearch/tradingagents",
+      "repo_stars": 126134,
+      "project_page": null,
+      "tldr": "A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio.",
+      "url": "https://huggingface.co/papers/2412.20138"
+    },
+    {
+      "id": "2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "upvotes": 56,
+      "repo": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+      "repo_stars": 332,
+      "project_page": "https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "tldr": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.",
+      "url": "https://huggingface.co/papers/2612.13700"
+    },
+    {
+      "id": "2610.22732",
+      "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+      "upvotes": 21,
+      "repo": "https://github.com/microsoft/TokenEconomizer",
+      "repo_stars": 8888,
+      "project_page": "https://tokeneconomizer.github.io/",
+      "tldr": "TokenEconomizer reduces recurring token costs of coding agents across sequential real-world tasks by pruning irrelevant tools, injecting micro-skills, and interrupting failure loops.",
+      "url": "https://huggingface.co/papers/2610.22732"
+    },
+    {
+      "id": "2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "upvotes": 82,
+      "repo": "https://github.com/vllm-project/vllm",
+      "repo_stars": 86094,
+      "project_page": null,
+      "tldr": "PagedAttention algorithm and vLLM system enhance the throughput of large language models by efficiently managing memory and reducing waste in the key-value cache.",
+      "url": "https://huggingface.co/papers/2309.06180"
+    },
+    {
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "upvotes": 20,
+      "repo": "https://github.com/AmphionTeam/AmphionLive",
+      "repo_stars": 247,
+      "project_page": "https://amphionlive.github.io/",
+      "tldr": "AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.",
+      "url": "https://huggingface.co/papers/2612.13684"
+    },
+    {
+      "id": "2610.08699",
+      "title": "nanoMuse: An Open-Source Personal Agent for Every Device You Own",
+      "upvotes": 103,
+      "repo": "https://github.com/nano-muse/nanoMuse",
+      "repo_stars": 4453,
+      "project_page": "https://nanomuse.cn/",
+      "tldr": "Assistants from 2011 answered and waited, and agents from 2023 did a task and stopped.",
+      "url": "https://huggingface.co/papers/2610.08699"
+    },
+    {
+      "id": "2407.16741",
+      "title": "OpenDevin: An Open Platform for AI Software Developers as Generalist Agents",
+      "upvotes": 89,
+      "repo": "https://github.com/opendevin/opendevin",
+      "repo_stars": 95409,
+      "project_page": null,
+      "tldr": "OpenDevin is a platform for developing AI agents that interact with the world by writing code, using command lines, and browsing the web, with support for multiple agents and evaluation benchmarks.",
+      "url": "https://huggingface.co/papers/2407.16741"
+    },
+    {
+      "id": "2612.15097",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "upvotes": 60,
+      "repo": "https://github.com/Tencent/WeMM-Embedding",
+      "repo_stars": 1942,
+      "project_page": null,
+      "tldr": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales.",
+      "url": "https://huggingface.co/papers/2612.15097"
+    },
+    {
+      "id": "2612.04209",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "upvotes": 19,
+      "repo": "https://github.com/PaddlePaddle/PaddleOCR",
+      "repo_stars": 94245,
+      "project_page": "https://www.paddleocr.com",
+      "tldr": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees.",
+      "url": "https://huggingface.co/papers/2612.04209"
+    },
+    {
+      "id": "2601.23265",
+      "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+      "upvotes": 230,
+      "repo": "https://github.com/dwzhu-pku/PaperBanana",
+      "repo_stars": 8031,
+      "project_page": "https://dwzhu-pku.github.io/PaperBanana/",
+      "tldr": "_paperbanana is an agentic framework that automates the creation of publication-ready academic illustrations using advanced vision-language models and image generation techniques.",
+      "url": "https://huggingface.co/papers/2601.23265"
+    },
+    {
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "upvotes": 127,
+      "repo": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+      "repo_stars": 199,
+      "project_page": "https://halley-lab.github.io/3d-coding",
+      "tldr": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+      "url": "https://huggingface.co/papers/2612.17181"
+    },
+    {
+      "id": "2508.02739",
+      "title": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "upvotes": 66,
+      "repo": "https://github.com/shiyu-coder/Kronos",
+      "repo_stars": 48814,
+      "project_page": null,
+      "tldr": "Kronos, a specialized pre-training framework for financial K-line data, outperforms existing models in forecasting and synthetic data generation through a unique tokenizer and autoregressive pre-training on a large dataset.",
+      "url": "https://huggingface.co/papers/2508.02739"
+    }
+  ],
+  "lobsters": [
+    {
+      "title": "jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "score": 113,
+      "comment_count": 11,
+      "tags": [
+        "c++",
+        "clojure",
+        "compilers",
+        "lisp",
+        "plt"
+      ],
+      "short_id_url": "https://lobste.rs/s/dghvwf",
+      "comments_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"
+    },
+    {
+      "title": "Hundreds of papers report randomly generated numbers as data",
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "score": 60,
+      "comment_count": 8,
+      "tags": [
+        "science"
+      ],
+      "short_id_url": "https://lobste.rs/s/jcvm3y",
+      "comments_url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"
+    },
+    {
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "score": 10,
+      "comment_count": 6,
+      "tags": [
+        "hardware",
+        "web"
+      ],
+      "short_id_url": "https://lobste.rs/s/z9qzw8",
+      "comments_url": "https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this"
+    },
+    {
+      "title": "Zellij: Our position on Rex and Superlogical",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "score": 59,
+      "comment_count": 15,
+      "tags": [
+        "culture"
+      ],
+      "short_id_url": "https://lobste.rs/s/bmza6p",
+      "comments_url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical"
+    },
+    {
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "score": 18,
+      "comment_count": 5,
+      "tags": [
+        "reversing",
+        "security"
+      ],
+      "short_id_url": "https://lobste.rs/s/ziszxd",
+      "comments_url": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"
+    },
+    {
+      "title": "1.111B Class .xyz domains",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "score": 43,
+      "comment_count": 16,
+      "tags": [
+        "networking",
+        "web"
+      ],
+      "short_id_url": "https://lobste.rs/s/w2b0wx",
+      "comments_url": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains"
+    },
+    {
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "score": 11,
+      "comment_count": 2,
+      "tags": [
+        "ruby"
+      ],
+      "short_id_url": "https://lobste.rs/s/xhcahz",
+      "comments_url": "https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next"
+    },
+    {
+      "title": "Servo 0.9.0 (or November in Servo)",
+      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "score": 75,
+      "comment_count": 1,
+      "tags": [
+        "browsers",
+        "release",
+        "rust"
+      ],
+      "short_id_url": "https://lobste.rs/s/9jz5ix",
+      "comments_url": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"
+    },
+    {
+      "title": "L4 In Small Pieces",
+      "url": "https://tk.inc/blog/l4-in-small-pieces/",
+      "score": 17,
+      "comment_count": 0,
+      "tags": [
+        "osdev"
+      ],
+      "short_id_url": "https://lobste.rs/s/nfy9ny",
+      "comments_url": "https://lobste.rs/s/nfy9ny/l4_small_pieces"
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/",
+      "score": 36,
+      "comment_count": 3,
+      "tags": [
+        "ai",
+        "cryptography"
+      ],
+      "short_id_url": "https://lobste.rs/s/qtl2h5",
+      "comments_url": "https://lobste.rs/s/qtl2h5/statement_from_cryptography"
+    },
+    {
+      "title": "Why write engineering blog posts?",
+      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "score": 27,
+      "comment_count": 7,
+      "tags": [
+        "practices"
+      ],
+      "short_id_url": "https://lobste.rs/s/pcvlmi",
+      "comments_url": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"
+    },
+    {
+      "title": "Inko 0.22.0 released",
+      "url": "https://inko-lang.org/news/inko-0-22-0-released/",
+      "score": 27,
+      "comment_count": 7,
+      "tags": [
+        "plt",
+        "release"
+      ],
+      "short_id_url": "https://lobste.rs/s/b6ajw0",
+      "comments_url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released"
+    },
+    {
+      "title": "Portable Markdown – a PDF alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 9,
+      "comment_count": 12,
+      "tags": [
+        "programming"
+      ],
+      "short_id_url": "https://lobste.rs/s/jqbcwk",
+      "comments_url": "https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative"
+    },
+    {
+      "title": "Common Lisp data structures",
+      "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
+      "score": 1,
+      "comment_count": 0,
+      "tags": [
+        "lisp"
+      ],
+      "short_id_url": "https://lobste.rs/s/3pawso",
+      "comments_url": "https://lobste.rs/s/3pawso/common_lisp_data_structures"
+    },
+    {
+      "title": "Reminder: London meetup tomorrow at 1pm",
+      "url": "",
+      "score": 3,
+      "comment_count": 0,
+      "tags": [
+        "event"
+      ],
+      "short_id_url": "https://lobste.rs/s/yopuze",
+      "comments_url": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm"
+    },
+    {
+      "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+      "url": "https://eprint.iacr.org/2026/3187",
+      "score": 10,
+      "comment_count": 1,
+      "tags": [
+        "cryptography"
+      ],
+      "short_id_url": "https://lobste.rs/s/yatl0h",
+      "comments_url": "https://lobste.rs/s/yatl0h/subexponential_time_algorithm_for"
+    },
+    {
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "score": 64,
+      "comment_count": 17,
+      "tags": [
+        "formalmethods"
+      ],
+      "short_id_url": "https://lobste.rs/s/dzwut4",
+      "comments_url": "https://lobste.rs/s/dzwut4/formal_methods_theater"
+    },
+    {
+      "title": "Finding bugs in DuckDB with property-based testing",
+      "url": "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/",
+      "score": 9,
+      "comment_count": 0,
+      "tags": [
+        "debugging"
+      ],
+      "short_id_url": "https://lobste.rs/s/oqhqk9",
+      "comments_url": "https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based"
+    },
+    {
+      "title": "A 10x faster Hebrew Date algorithm",
+      "url": "https://www.benjoffe.com/fast-hebrew-date",
+      "score": 55,
+      "comment_count": 15,
+      "tags": [
+        "c++",
+        "performance"
+      ],
+      "short_id_url": "https://lobste.rs/s/kv2avv",
+      "comments_url": "https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm"
+    },
+    {
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "score": 38,
+      "comment_count": 11,
+      "tags": [
+        "security"
+      ],
+      "short_id_url": "https://lobste.rs/s/ujrfur",
+      "comments_url": "https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every"
+    }
+  ],
+  "status": [
+    {
+      "name": "GitHub 搜索",
+      "error": null,
+      "note": "4/4 个关键词"
+    },
+    {
+      "name": "star 历史",
+      "error": null,
+      "note": "20/20"
+    },
+    {
+      "name": "HN 覆盖",
+      "error": null,
+      "note": "20/20"
+    },
+    {
+      "name": "爆发",
+      "error": null,
+      "note": "15 个"
+    },
+    {
+      "name": "HF 模型",
+      "error": null,
+      "note": "新上榜 3 个"
+    },
+    {
+      "name": "Show HN",
+      "error": null,
+      "note": "20 条"
+    },
+    {
+      "name": "HF 论文",
+      "error": null,
+      "note": "20 篇"
+    },
+    {
+      "name": "Lobsters",
+      "error": null,
+      "note": "20 条"
+    },
+    {
+      "name": "复盘",
+      "error": "3 个没查到，下次再查",
+      "note": ""
+    }
+  ],
+  "memory": true,
+  "first_run": false,
+  "stars_since": "2026-12-11",
+  "breakouts": [
+    {
+      "repo": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "desc": "Open an app. You're in iOS.",
+      "stars": 9448,
+      "per_day": 3081,
+      "delta": 2376,
+      "age_days": 3.1,
+      "variants": [
+        "idroid",
+        "tiann idroid",
+        "weishu idroid"
+      ],
+      "hn": {
+        "posts": 2,
+        "max_points": 526,
+        "best": "https://news.ycombinator.com/item?id=50833569",
+        "first_found": "2026-12-10T04:39:10Z"
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 5515,
+      "per_day": 2873,
+      "delta": 1825,
+      "age_days": 1.9,
+      "variants": [
+        "all uncensored ai",
+        "51bodila all uncensored ai",
+        "bodila all uncensored ai"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "stars": 16346,
+      "per_day": 2290,
+      "delta": 419,
+      "age_days": 7.1,
+      "variants": [
+        "larp",
+        "larpcity larp"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "stars": 4752,
+      "per_day": 831,
+      "delta": 2114,
+      "age_days": 5.7,
+      "variants": [
+        "vodka",
+        "skuza-oss vodka",
+        "skuza vodka"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 18924,
+      "per_day": 1922,
+      "delta": 797,
+      "age_days": 9.8,
+      "variants": [
+        "sculta",
+        "wrong-nebula sculta",
+        "nebula sculta"
+      ],
+      "hn": {
+        "posts": 1,
+        "max_points": 4,
+        "best": "https://news.ycombinator.com/item?id=50836105",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 3606,
+      "per_day": 1343,
+      "delta": 367,
+      "age_days": 2.7,
+      "variants": [
+        "quant trading math",
+        "51bodila quant trading math",
+        "bodila quant trading math"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "stars": 2404,
+      "per_day": 1224,
+      "delta": 1117,
+      "age_days": 2.0,
+      "variants": [
+        "awesome free ai apis",
+        "ritonchain awesome free ai apis",
+        "venus awesome free ai apis"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "stars": 2619,
+      "per_day": 637,
+      "delta": 1128,
+      "age_days": 4.1,
+      "variants": [
+        "simbox",
+        "anshpay simbox",
+        "ansh simbox"
+      ],
+      "hn": {
+        "posts": 2,
+        "max_points": 5,
+        "best": "https://news.ycombinator.com/item?id=50849504",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": true
+    },
+    {
+      "repo": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "stars": 4399,
+      "per_day": 1060,
+      "delta": 97,
+      "age_days": 4.2,
+      "variants": [
+        "awesome claude trading",
+        "ritonchain awesome claude trading",
+        "venus awesome claude trading"
+      ],
+      "hn": {
+        "posts": 1,
+        "max_points": 1,
+        "best": "https://news.ycombinator.com/item?id=50836516",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "stars": 6402,
+      "per_day": 1002,
+      "delta": 283,
+      "age_days": 6.4,
+      "variants": [
+        "game anything",
+        "hkuds game anything"
+      ],
+      "hn": {
+        "posts": 0,
+        "max_points": 0,
+        "best": null,
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 2828,
+      "per_day": 915,
+      "delta": 389,
+      "age_days": 3.1,
+      "variants": [
+        "langcore live2d studio",
+        "misakago langcore live2d studio",
+        "yang langcore live2d studio"
+      ],
+      "hn": {
+        "posts": 1,
+        "max_points": 1,
+        "best": "https://news.ycombinator.com/item?id=50849374",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "stars": 1604,
+      "per_day": 855,
+      "delta": 292,
+      "age_days": 1.9,
+      "variants": [
+        "tear",
+        "anomalyco tear",
+        "anomaly tear"
+      ],
+      "hn": {
+        "posts": 3,
+        "max_points": 3,
+        "best": "https://news.ycombinator.com/item?id=36298350",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 2304,
+      "per_day": 229,
+      "delta": 842,
+      "age_days": 10.1,
+      "variants": [
+        "mrnote",
+        "mrnote-ai mrnote"
+      ],
+      "hn": {
+        "posts": 1,
+        "max_points": 3,
+        "best": "https://news.ycombinator.com/item?id=15732269",
+        "first_found": null
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "desc": "",
+      "stars": 2817,
+      "per_day": 702,
+      "delta": 471,
+      "age_days": 4.0,
+      "variants": [
+        "qwen svg",
+        "qwenlm qwen svg",
+        "qwen qwen svg"
+      ],
+      "hn": {
+        "posts": 3,
+        "max_points": 753,
+        "best": "https://news.ycombinator.com/item?id=50837516",
+        "first_found": "2026-12-10T12:50:21Z"
+      },
+      "known": false,
+      "is_new": false
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "desc": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "stars": 7171,
+      "per_day": 700,
+      "delta": 116,
+      "age_days": 10.2,
+      "variants": [
+        "wsm",
+        "mxhm11cr wsm",
+        "leminos wsm"
+      ],
+      "hn": {
+        "posts": 5,
+        "max_points": 153,
+        "best": "https://news.ycombinator.com/item?id=50778583",
+        "first_found": "2026-12-05T22:28:39Z"
+      },
+      "known": false,
+      "is_new": false
+    }
+  ],
+  "new_models": [
+    {
+      "name": "ace music v1 flash",
+      "rank": 14,
+      "ids": [
+        "ACE-Music/ACE-Music-V1-Flash"
+      ],
+      "task": "text-to-audio",
+      "likes": 337
+    },
+    {
+      "name": "swift qwen4",
+      "rank": 22,
+      "ids": [
+        "ukisai/Swift-Qwen4-35B-A3B"
+      ],
+      "task": "image-text-to-text",
+      "likes": 239
+    },
+    {
+      "name": "inkling 2 mini",
+      "rank": 40,
+      "ids": [
+        "thinkingmachines/Inkling-2-Mini-Base"
+      ],
+      "task": "image-text-to-text",
+      "likes": 161
+    }
+  ],
+  "review": {
+    "checked": [
+      {
+        "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 900,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "flint63-code/gitdesk-windows",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 908,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "gary23w/f-ck_data_brokers",
+        "first_seen": "2026-11-28",
+        "first_signal": "discovered",
+        "first_stars": 886,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "hit",
+          "stars": 5452,
+          "hn_max": 262,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "hollow-445/windows-keyboard-manager",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 897,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "leaf7684/windows-modern-media-player",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 898,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 907,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "nocta1554/windows-video-downloader-gui",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 904,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "riveran0226/windows-explorer-blur-mica",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 915,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "stellarr-studio/kelvaroq",
+        "first_seen": "2026-11-28",
+        "first_signal": "check",
+        "first_stars": 520,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      },
+      {
+        "repo": "trustno1-coder/VIctory-NVIDIA",
+        "first_seen": "2026-11-28",
+        "first_signal": "breakout",
+        "first_stars": 4338,
+        "review": {
+          "on": "2026-12-12",
+          "outcome": "gone",
+          "stars": 0,
+          "hn_max": 0,
+          "lead_days": null
+        }
+      }
+    ],
+    "summary": [
+      {
+        "signal": "breakout",
+        "checked": 118,
+        "hit": 74,
+        "median_lead": 0
+      },
+      {
+        "signal": "check",
+        "checked": 60,
+        "hit": 38,
+        "median_lead": 0
+      },
+      {
+        "signal": "cooling",
+        "checked": 7,
+        "hit": 0,
+        "median_lead": null
+      },
+      {
+        "signal": "discovered",
+        "checked": 8,
+        "hit": 5,
+        "median_lead": null
+      },
+      {
+        "signal": "idle",
+        "checked": 1,
+        "hit": 0,
+        "median_lead": null
+      },
+      {
+        "signal": "in_window",
+        "checked": 39,
+        "hit": 18,
+        "median_lead": 0
+      }
+    ],
+    "pending": 99,
+    "failed": 3
+  }
+}
