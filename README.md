@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-14
+### 最新一期：2026-12-15
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 106 个，细查 20 个，🟢 窗口内 10 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 105 个，细查 20 个，🟢 窗口内 8 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 94.1 | 🟢 窗口内 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | There can be more than Notion, Miro and Microsoft Office. MR… | 2874 | +2548 |
-| 92.8 | 🟢 窗口内 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompil… | 2911 | +2273 |
-| 90.6 | 🟢 窗口内 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2177 | +1893 |
-| 87 | 🟢 窗口内 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 1409 | +1409 |
-| 84.4 | 🟢 窗口内 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Turn ONE flat image into a 60fps 2.5D parallax reel using Na… | 1131 | +1131 |
-| 83.2 | 🟢 窗口内 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or tra… | 1027 | +1027 |
-| 81.9 | 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Rewrite any repo into a nano one. https://discord.com/invite… | 1197 | +922 |
-| 81.9 | 🆕 🟢 窗口内 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 917 | +916 |
-| 81.1 | 🟢 窗口内 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | AI assistant and MCP bridge for Blender: chat with a local o… | 1453 | +860 |
-| 78 | 🟢 窗口内 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | The three.js of audio: write songs in a few lines of JavaScr… | 796 | +666 |
+| 87.5 | 🟢 窗口内 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 1786 | +1470 |
+| 86.3 | 🟢 窗口内 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2310 | +1332 |
+| 84.4 | 🟢 窗口内 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 1146 | +1129 |
+| 84.2 | 🟢 窗口内 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or tra… | 1111 | +1111 |
+| 80.5 | 🆕 🟢 窗口内 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self… | 815 | +816 |
+| 80.3 | 🆕 🟢 窗口内 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 806 | +806 |
+| 79.6 | 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Rewrite any repo into a nano one. https://discord.com/invite… | 1342 | +762 |
+| 77.5 | 🆕 🟢 窗口内 | [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent… | 635 | +635 |
+| 63.2 | 🟡 在降温 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | The Official Unofficial NVIDIA Windows Driver — 100% Rust, c… | 1535 | +555 |
+| 62.8 | 🟡 在降温 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 📚 《从零开始设计智能体》 | 1787 | +533 |
 
-**🚀 爆发**：[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 每天 +2146 · [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) 每天 +311 · [tiann/iDroid](https://github.com/tiann/iDroid) 每天 +2489 · [skuza-oss/vodka](https://github.com/skuza-oss/vodka) 每天 +1188 · [larpcity/larp](https://github.com/larpcity/larp) 每天 +1854
+**🚀 爆发**：[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +4992 · [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) 每天 +512 · [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 每天 +2149 · [tiann/iDroid](https://github.com/tiann/iDroid) 每天 +2211 · [skuza-oss/vodka](https://github.com/skuza-oss/vodka) 每天 +1256
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 74/119 · 🔴 先核对 41/64 · 🟡 在降温 0/7 · 🔵 已被发现 5/8 · 💤 不活跃 0/1 · 🟢 窗口内 18/40
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 77/124 · 🔴 先核对 41/64 · 🟡 在降温 0/7 · 🔵 已被发现 5/8 · 💤 不活跃 0/1 · 🟢 窗口内 19/41
 
-**趋势**：`claude-code` 28 个 · `codex` 25 个 · `windows` 22 个 · `ai-agents` 21 个 · `agent-skills` 16 个 · `llm` 13 个
+**趋势**：`claude-code` 27 个 · `ai-agents` 25 个 · `codex` 25 个 · `windows` 21 个 · `agent-skills` 15 个 · `desktop-app` 13 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-15](radar/2026/12/2026-12-15.md) | 105 | 8 | 8 | 15 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |
 | [2026-12-14](radar/2026/12/2026-12-14.md) | 106 | 4 | 10 | 15 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) |
 | [2026-12-13](radar/2026/12/2026-12-13.md) | 103 | 5 | 13 | 15 | [sai2fast/zword](https://github.com/sai2fast/zword) |
 | [2026-12-12](radar/2026/12/2026-12-12.md) | 104 | 2 | 12 | 15 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) |
@@ -59,6 +60,5 @@
 | [2026-12-04](radar/2026/12/2026-12-04.md) | 102 | 7 | 10 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
 | [2026-12-02](radar/2026/12/2026-12-02.md) | 100 | 11 | 11 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
 | [2026-12-01](radar/2026/12/2026-12-01.md) | 102 | 10 | 11 | 15 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) |
-| [2026-11-30](radar/2026/11/2026-11-30.md) | 104 | 7 | 9 | 15 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
 
 <!-- radar:end -->
