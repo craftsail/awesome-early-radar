@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-16](2026/12/2026-12-16.md) | 104 | 2 | 6 | 15 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |
 | [2026-12-15](2026/12/2026-12-15.md) | 105 | 8 | 8 | 15 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |
 | [2026-12-14](2026/12/2026-12-14.md) | 106 | 4 | 10 | 15 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) |
 | [2026-12-13](2026/12/2026-12-13.md) | 103 | 5 | 13 | 15 | [sai2fast/zword](https://github.com/sai2fast/zword) |
