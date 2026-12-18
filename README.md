@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-17
+### 最新一期：2026-12-18
 
 [完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 101 个，细查 20 个，🟢 窗口内 7 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 87.8 | 🟢 窗口内 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self… | 1535 | +1504 |
-| 86 | 🟢 窗口内 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 2053 | +1291 |
-| 84.6 | 🟢 窗口内 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or tra… | 1154 | +1154 |
-| 83.7 | 🟢 窗口内 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 1399 | +1069 |
-| 82.6 | 🟢 窗口内 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 973 | +973 |
-| 82.2 | 🟢 窗口内 | [anomalyco/baku](https://github.com/anomalyco/baku) | Agent-first headless Blender: warm daemon, CLI + MCP, the bp… | 941 | +941 |
-| 78.8 | 🟢 窗口内 | [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent… | 710 | +710 |
-| 64.2 | 🟡 在降温 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2531 | +616 |
-| 60.2 | 🟡 在降温 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | The Official Unofficial NVIDIA Windows Driver — 100% Rust, c… | 1659 | +412 |
-| 57.8 | 🟡 在降温 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 2261 | +323 |
+| 90.1 | 🟢 窗口内 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self… | 1869 | +1823 |
+| 85 | 🟢 窗口内 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 2159 | +1187 |
+| 83.9 | 🟢 窗口内 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 1087 | +1087 |
+| 83.7 | 🟢 窗口内 | [anomalyco/baku](https://github.com/anomalyco/baku) | Agent-first headless Blender: warm daemon, CLI + MCP, the bp… | 1065 | +1065 |
+| 83.3 | 🟢 窗口内 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 1516 | +1031 |
+| 79.3 | 🟢 窗口内 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Two paths in one repo: learn quant trading from zero, or tra… | 1166 | +738 |
+| 79.3 | 🟢 窗口内 | [xsser/agx](https://github.com/xsser/agx) | 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent… | 742 | +742 |
+| 64 | 🟡 在降温 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2597 | +601 |
+| 59.8 | 🟡 在降温 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | The Official Unofficial NVIDIA Windows Driver — 100% Rust, c… | 1717 | +396 |
+| 57.5 | 🟡 在降温 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 2310 | +313 |
 
-**🚀 爆发**：[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +9147 · [tiann/iDroid](https://github.com/tiann/iDroid) 每天 +1933 · [saadkamal/opensky](https://github.com/saadkamal/opensky) 每天 +1486 · [skuza-oss/vodka](https://github.com/skuza-oss/vodka) 每天 +1219 · [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) 每天 +1098
+**🚀 爆发**：[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +8377 · [tiann/iDroid](https://github.com/tiann/iDroid) 每天 +1809 · [saadkamal/opensky](https://github.com/saadkamal/opensky) 每天 +1526 · [skuza-oss/vodka](https://github.com/skuza-oss/vodka) 每天 +1185 · [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) 每天 +1050
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 79/126 · 🔴 先核对 42/68 · 🟡 在降温 0/7 · 🔵 已被发现 5/8 · 💤 不活跃 0/1 · 🟢 窗口内 19/43
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 82/129 · 🔴 先核对 42/68 · 🟡 在降温 0/7 · 🔵 已被发现 5/9 · 💤 不活跃 0/1 · 🟢 窗口内 21/46
 
-**趋势**：`claude-code` 29 个 · `codex` 27 个 · `ai-agents` 25 个 · `windows` 22 个 · `agent-skills` 14 个 · `desktop-app` 14 个
+**趋势**：`claude-code` 27 个 · `codex` 25 个 · `ai-agents` 24 个 · `windows` 22 个 · `desktop-app` 14 个 · `macos` 14 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-18](radar/2026/12/2026-12-18.md) | 101 | 4 | 7 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-17](radar/2026/12/2026-12-17.md) | 101 | 6 | 7 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-16](radar/2026/12/2026-12-16.md) | 104 | 2 | 6 | 15 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |
 | [2026-12-15](radar/2026/12/2026-12-15.md) | 105 | 8 | 8 | 15 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |
@@ -59,6 +60,5 @@
 | [2026-12-07](radar/2026/12/2026-12-07.md) | 105 | 8 | 6 | 15 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) |
 | [2026-12-06](radar/2026/12/2026-12-06.md) | 104 | 5 | 8 | 15 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) |
 | [2026-12-05](radar/2026/12/2026-12-05.md) | 103 | 10 | 7 | 15 | [xikhar/papercraft](https://github.com/xikhar/papercraft) |
-| [2026-12-04](radar/2026/12/2026-12-04.md) | 102 | 7 | 10 | 15 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
 
 <!-- radar:end -->
