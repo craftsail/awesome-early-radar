@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-20
+### 最新一期：2026-12-21
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 97 个，细查 20 个，🟢 窗口内 8 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 93 个，细查 20 个，🟢 窗口内 6 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 91.7 | 🟢 窗口内 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self… | 2230 | +2075 |
-| 88.9 | 🟢 窗口内 | [nexu-io/opentv](https://github.com/nexu-io/opentv) | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral sh… | 1643 | +1643 |
-| 84 | 🟢 窗口内 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real s… | 1095 | +1095 |
-| 82.4 | 🟢 窗口内 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | PaperDraw is a harness for drawing the figures and tables of… | 957 | +957 |
-| 81.2 | 🟢 窗口内 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 1258 | +865 |
-| 80.8 | 🟢 窗口内 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Enterprise Identity, RBAC & Gateway Governance for Humans an… | 837 | +837 |
-| 78.5 | 🆕 🟢 窗口内 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust app… | 695 | +695 |
-| 76.3 | 🟢 窗口内 | [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering) | A practical guide to prompt engineering and agentic software… | 1121 | +575 |
-| 69.2 | 🟡 在降温 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 2280 | +1007 |
-| 66.9 | 🟡 在降温 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 1669 | +800 |
+| 91.5 | 🟢 窗口内 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self… | 2505 | +2055 |
+| 90.2 | 🟢 窗口内 | [nexu-io/opentv](https://github.com/nexu-io/opentv) | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral sh… | 1838 | +1834 |
+| 88.9 | 🟢 窗口内 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real s… | 1655 | +1655 |
+| 83 | 🟢 窗口内 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | PaperDraw is a harness for drawing the figures and tables of… | 1008 | +1008 |
+| 81.9 | 🟢 窗口内 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust app… | 917 | +917 |
+| 81.5 | 🟢 窗口内 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Enterprise Identity, RBAC & Gateway Governance for Humans an… | 888 | +888 |
+| 66.2 | 🟡 在降温 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 2362 | +750 |
+| 66 | 🟡 在降温 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 1760 | +734 |
+| 64.1 | 🟡 在降温 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 1312 | +608 |
+| 62.7 | 🟡 在降温 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2739 | +527 |
 
-**🚀 爆发**：[anthropics/rattle](https://github.com/anthropics/rattle) 每天 +8482 · [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +6586 · [the-shop/mitnc](https://github.com/the-shop/mitnc) 每天 +3111 · [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) 每天 +2080 · [azakhary/humanoit](https://github.com/azakhary/humanoit) 每天 +960
+**🚀 爆发**：[the-shop/mitnc](https://github.com/the-shop/mitnc) 每天 +8800 · [anthropics/rattle](https://github.com/anthropics/rattle) 每天 +7433 · [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +5905 · [ChipBeeRegister/Lossless-Scaling-2026](https://github.com/ChipBeeRegister/Lossless-Scaling-2026) 每天 +2865 · [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) 每天 +2064
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 82/132 · 🔴 先核对 44/73 · 🟡 在降温 0/7 · 🔵 已被发现 6/10 · 💤 不活跃 0/1 · 🟢 窗口内 22/47
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 84/135 · 🔴 先核对 45/75 · 🟡 在降温 0/7 · 🔵 已被发现 6/10 · 💤 不活跃 0/1 · 🟢 窗口内 22/47
 
-**趋势**：`claude-code` 25 个 · `windows` 23 个 · `codex` 22 个 · `ai-agents` 21 个 · `macos` 14 个 · `desktop-app` 14 个
+**趋势**：`claude-code` 26 个 · `ai-agents` 24 个 · `windows` 22 个 · `codex` 22 个 · `llm` 13 个 · `mcp-server` 13 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-21](radar/2026/12/2026-12-21.md) | 93 | 5 | 6 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-20](radar/2026/12/2026-12-20.md) | 97 | 5 | 8 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-19](radar/2026/12/2026-12-19.md) | 100 | 7 | 9 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-18](radar/2026/12/2026-12-18.md) | 101 | 4 | 7 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
@@ -59,6 +60,5 @@
 | [2026-12-10](radar/2026/12/2026-12-10.md) | 107 | 8 | 11 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-09](radar/2026/12/2026-12-09.md) | 105 | 6 | 8 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
 | [2026-12-08](radar/2026/12/2026-12-08.md) | 105 | 15 | 6 | 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) |
-| [2026-12-07](radar/2026/12/2026-12-07.md) | 105 | 8 | 6 | 15 | [rokartur/vsrustium](https://github.com/rokartur/vsrustium) |
 
 <!-- radar:end -->
