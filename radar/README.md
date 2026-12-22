@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-22](2026/12/2026-12-22.md) | 95 | 7 | 7 | 15 | [nexu-io/opentv](https://github.com/nexu-io/opentv) |
 | [2026-12-21](2026/12/2026-12-21.md) | 93 | 5 | 6 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-20](2026/12/2026-12-20.md) | 97 | 5 | 8 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
 | [2026-12-19](2026/12/2026-12-19.md) | 100 | 7 | 9 | 15 | [future-agi/omega](https://github.com/future-agi/omega) |
