@@ -19,33 +19,34 @@
 
 <!-- radar:start -->
 
-### 最新一期：2026-12-24
+### 最新一期：2026-12-25
 
-[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 96 个，细查 20 个，🟢 窗口内 7 个
+[完整选题单](radar/latest.md) · [历史](radar/README.md) · 候选 95 个，细查 20 个，🟢 窗口内 4 个
 
 | 分 | 判断 | 仓库 | 一句话 | star | 近 7 天 |
 | ---: | --- | --- | --- | ---: | ---: |
-| 86.9 | 🟢 窗口内 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real s… | 2101 | +1400 |
-| 84.8 | 🟢 窗口内 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust app… | 1402 | +1175 |
-| 80.6 | 🆕 🟢 窗口内 | [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for… | 990 | +822 |
-| 79.4 | 🟢 窗口内 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,5… | 1092 | +744 |
-| 79.1 | 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD | 2180 | +728 |
-| 74.5 | 🟢 窗口内 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Enterprise Identity, RBAC & Gateway Governance for Humans an… | 862 | +496 |
-| 73.8 | 🟢 窗口内 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | 📚 《从零开始设计智能体》 | 2358 | +469 |
-| 70.4 | 🟡 在降温 | [nexu-io/opentv](https://github.com/nexu-io/opentv) | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral sh… | 2379 | +1144 |
-| 63.5 | 🟡 在降温 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for… | 2085 | +572 |
-| 62.7 | 🟡 在降温 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 1635 | +525 |
+| 86 | 🟢 窗口内 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real s… | 2222 | +1294 |
+| 84.5 | 🟢 窗口内 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD | 2628 | +1140 |
+| 84.2 | 🟢 窗口内 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Free, open-source app store and package manager for Rust app… | 1564 | +1112 |
+| 83 | 🟢 窗口内 | [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for… | 1254 | +1010 |
+| 68.7 | 🟡 在降温 | [nexu-io/opentv](https://github.com/nexu-io/opentv) | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral sh… | 2481 | +959 |
+| 63.2 | 🟡 在降温 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb) | AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,5… | 1157 | +557 |
+| 62 | 🟡 在降温 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game… | 1702 | +490 |
+| 61.5 | 🟡 在降温 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the… | 2695 | +468 |
+| 55.8 | 🟡 在降温 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | PaperDraw is a harness for drawing the figures and tables of… | 1170 | +265 |
+| 52.8 | 🟡 在降温 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart web distille… | 2834 | +195 |
 
-**🚀 爆发**：[the-shop/mitnc](https://github.com/the-shop/mitnc) 每天 +5049 · [anthropics/rattle](https://github.com/anthropics/rattle) 每天 +4928 · [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +4535 · [anomalyco/blood](https://github.com/anomalyco/blood) 每天 +647 · [PycKamil/skyfall](https://github.com/PycKamil/skyfall) 每天 +499
+**🚀 爆发**：[anthropics/rattle](https://github.com/anthropics/rattle) 每天 +4348 · [the-shop/mitnc](https://github.com/the-shop/mitnc) 每天 +4277 · [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 每天 +4196 · [yetone/alma](https://github.com/yetone/alma) 每天 +2317 · [anomalyco/blood](https://github.com/anomalyco/blood) 每天 +762
 
-**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 90/147 · 🔴 先核对 50/82 · 🟡 在降温 0/7 · 🔵 已被发现 7/11 · 💤 不活跃 0/1 · 🟢 窗口内 25/50
+**复盘**（最近 60 天，起来了 / 复盘了）：🚀 爆发 92/151 · 🔴 先核对 50/83 · 🟡 在降温 0/7 · 🔵 已被发现 7/11 · 💤 不活跃 0/1 · 🟢 窗口内 25/50
 
-**趋势**：`claude-code` 27 个 · `ai-agents` 25 个 · `codex` 25 个 · `windows` 16 个 · `mcp-server` 16 个 · `typescript` 13 个
+**趋势**：`claude-code` 27 个 · `ai-agents` 25 个 · `codex` 25 个 · `mcp-server` 15 个 · `developer-tools` 15 个 · `windows` 13 个
 
 ### 最近 14 期
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-25](radar/2026/12/2026-12-25.md) | 95 | 10 | 4 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-24](radar/2026/12/2026-12-24.md) | 96 | 3 | 7 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-23](radar/2026/12/2026-12-23.md) | 95 | 5 | 7 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-22](radar/2026/12/2026-12-22.md) | 95 | 7 | 7 | 15 | [nexu-io/opentv](https://github.com/nexu-io/opentv) |
@@ -59,6 +60,5 @@
 | [2026-12-14](radar/2026/12/2026-12-14.md) | 106 | 4 | 10 | 15 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) |
 | [2026-12-13](radar/2026/12/2026-12-13.md) | 103 | 5 | 13 | 15 | [sai2fast/zword](https://github.com/sai2fast/zword) |
 | [2026-12-12](radar/2026/12/2026-12-12.md) | 104 | 2 | 12 | 15 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) |
-| [2026-12-11](radar/2026/12/2026-12-11.md) | 106 | 6 | 11 | 15 | [sai2fast/zword](https://github.com/sai2fast/zword) |
 
 <!-- radar:end -->

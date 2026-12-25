@@ -4,6 +4,7 @@
 
 | 日期 | 候选 | 🆕 | 🟢 窗口内 | 🚀 爆发 | 头条 |
 | --- | ---: | ---: | ---: | ---: | --- |
+| [2026-12-25](2026/12/2026-12-25.md) | 95 | 10 | 4 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-24](2026/12/2026-12-24.md) | 96 | 3 | 7 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-23](2026/12/2026-12-23.md) | 95 | 5 | 7 | 15 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) |
 | [2026-12-22](2026/12/2026-12-22.md) | 95 | 7 | 7 | 15 | [nexu-io/opentv](https://github.com/nexu-io/opentv) |
